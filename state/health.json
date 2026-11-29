@@ -1,14 +1,14 @@
 {
  "active_issues": {},
- "last_checked": "2026-11-27",
- "last_success": "2026-11-27",
+ "last_checked": "2026-11-30",
+ "last_success": "2026-11-30",
  "latest_sources": {
   "NICE SF": {
-   "changes": 2,
+   "changes": 5,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.26",
-   "parsed": 4,
-   "raw": 4
+   "latest_date": "2026.11.27",
+   "parsed": 10,
+   "raw": 10
   },
   "NICE Watch": {
    "changes": 4,
@@ -24,18 +24,18 @@
    "raw": 0
   },
   "NICE신용평가": {
-   "changes": 8,
+   "changes": 10,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.26",
-   "parsed": 45,
-   "raw": 45
+   "latest_date": "2026.11.27",
+   "parsed": 48,
+   "raw": 48
   },
   "한국기업평가": {
    "changes": 10,
-   "excluded_cancel": 78,
-   "latest_date": "2026.11.26",
-   "parsed": 690,
-   "raw": 768
+   "excluded_cancel": 67,
+   "latest_date": "2026.11.27",
+   "parsed": 620,
+   "raw": 687
   },
   "한국기업평가 Watch": {
    "changes": 1,
@@ -44,20 +44,20 @@
    "raw": 20
   },
   "한국신용평가": {
-   "changes": 6,
+   "changes": 2,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.26",
-   "parsed": 597,
-   "raw": 597
+   "latest_date": "2026.11.27",
+   "parsed": 513,
+   "raw": 513
   }
  },
  "sources": {
   "NICE SF": {
-   "changes": 2,
+   "changes": 5,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.26",
-   "parsed": 4,
-   "raw": 4
+   "latest_date": "2026.11.27",
+   "parsed": 10,
+   "raw": 10
   },
   "NICE Watch": {
    "changes": 4,
@@ -73,18 +73,18 @@
    "raw": 0
   },
   "NICE신용평가": {
-   "changes": 8,
+   "changes": 10,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.26",
-   "parsed": 45,
-   "raw": 45
+   "latest_date": "2026.11.27",
+   "parsed": 48,
+   "raw": 48
   },
   "한국기업평가": {
    "changes": 10,
-   "excluded_cancel": 78,
-   "latest_date": "2026.11.26",
-   "parsed": 690,
-   "raw": 768
+   "excluded_cancel": 67,
+   "latest_date": "2026.11.27",
+   "parsed": 620,
+   "raw": 687
   },
   "한국기업평가 Watch": {
    "changes": 1,
@@ -93,11 +93,11 @@
    "raw": 20
   },
   "한국신용평가": {
-   "changes": 6,
+   "changes": 2,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.26",
-   "parsed": 597,
-   "raw": 597
+   "latest_date": "2026.11.27",
+   "parsed": 513,
+   "raw": 513
   }
  }
 }
