@@ -517,6 +517,23 @@
   "prev_rating": "A2+",
   "source": "한국기업평가"
  },
+ "한국기업평가|(주)휴비스|2026.11.30|BBB+|BBB+|안정적|부정적": {
+  "company": "(주)휴비스",
+  "date": "2026.11.30",
+  "eval_type": "수시",
+  "first_seen": "2026-12-01",
+  "kind": "전망변경",
+  "new_outlook": "부정적",
+  "new_rating": "BBB+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=BW4isfJQl8aiz2L6sBv0eAeh8VOF9JROy.r6NHBkxOw=&encSvcSeqNo=IsygeDuM6zUavZK2AT8WUQ==&evalNo=3&rptNo=03&fileName=&compCd=300146&compNm="
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "BBB+",
+  "source": "한국기업평가"
+ },
  "한국기업평가|2023기보제일차유동화전문(유)|2026.09.17|C|D||": {
   "company": "2023기보제일차유동화전문(유)",
   "date": "2026.09.17",
