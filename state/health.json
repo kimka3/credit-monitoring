@@ -1,6 +1,8 @@
 {
- "active_issues": {},
- "last_checked": "2026-12-01",
+ "active_issues": {
+  "99977c7aaf25f6eb2266": "보충조회에서 미발송 공시 발견 4건 (지연 공시/누락 가능): 삼성중공업(주) [2026.11.30], 삼성중공업(주) [2026.11.30], 프라이머리제일차 [2026.11.30], 프라이머리제일차 [2026.11.30]"
+ },
+ "last_checked": "2026-12-02",
  "last_success": "2026-12-01",
  "latest_sources": {
   "NICE SF": {
@@ -12,7 +14,7 @@
   },
   "NICE Watch": {
    "changes": 4,
-   "latest_date": "2026.11.20",
+   "latest_date": "2026.12.01",
    "parsed": 4,
    "raw": 16
   },
@@ -24,18 +26,18 @@
    "raw": 0
   },
   "NICE신용평가": {
-   "changes": 10,
+   "changes": 14,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.27",
-   "parsed": 48,
-   "raw": 48
+   "latest_date": "2026.12.01",
+   "parsed": 79,
+   "raw": 79
   },
   "한국기업평가": {
-   "changes": 11,
-   "excluded_cancel": 76,
-   "latest_date": "2026.11.30",
-   "parsed": 688,
-   "raw": 764
+   "changes": 13,
+   "excluded_cancel": 80,
+   "latest_date": "2026.12.01",
+   "parsed": 719,
+   "raw": 799
   },
   "한국기업평가 Watch": {
    "changes": 1,
@@ -44,11 +46,11 @@
    "raw": 20
   },
   "한국신용평가": {
-   "changes": 2,
+   "changes": 4,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.30",
-   "parsed": 590,
-   "raw": 590
+   "latest_date": "2026.12.01",
+   "parsed": 618,
+   "raw": 618
   }
  },
  "sources": {
@@ -61,7 +63,7 @@
   },
   "NICE Watch": {
    "changes": 4,
-   "latest_date": "2026.11.20",
+   "latest_date": "2026.12.01",
    "parsed": 4,
    "raw": 16
   },
@@ -73,18 +75,18 @@
    "raw": 0
   },
   "NICE신용평가": {
-   "changes": 10,
+   "changes": 14,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.27",
-   "parsed": 48,
-   "raw": 48
+   "latest_date": "2026.12.01",
+   "parsed": 79,
+   "raw": 79
   },
   "한국기업평가": {
-   "changes": 11,
-   "excluded_cancel": 76,
-   "latest_date": "2026.11.30",
-   "parsed": 688,
-   "raw": 764
+   "changes": 13,
+   "excluded_cancel": 80,
+   "latest_date": "2026.12.01",
+   "parsed": 719,
+   "raw": 799
   },
   "한국기업평가 Watch": {
    "changes": 1,
@@ -93,11 +95,11 @@
    "raw": 20
   },
   "한국신용평가": {
-   "changes": 2,
+   "changes": 4,
    "excluded_cancel": 0,
-   "latest_date": "2026.11.30",
-   "parsed": 590,
-   "raw": 590
+   "latest_date": "2026.12.01",
+   "parsed": 618,
+   "raw": 618
   }
  }
 }
