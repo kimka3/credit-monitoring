@@ -356,6 +356,32 @@
   "prev_rating": "A2-",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|신보2024제15차유동화전문(유)|2026.12.02|C (sf)|D (sf)|||instrument:SF": {
+  "company": "신보2024제15차유동화전문(유)",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "instrument": "SF",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "D (sf)",
+  "prev_outlook": "",
+  "prev_rating": "C (sf)",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|신보2024제16차유동화전문(유)|2026.12.02|C (sf)|D (sf)|||instrument:SF": {
+  "company": "신보2024제16차유동화전문(유)",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "instrument": "SF",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "D (sf)",
+  "prev_outlook": "",
+  "prev_rating": "C (sf)",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|에스디비제십차(주)|2026.11.27|A1 (sf)|A2+ (sf)|||instrument:SF": {
   "company": "에스디비제십차(주)",
   "date": "2026.11.27",
@@ -514,7 +540,7 @@
   "date": "2026.11.26",
   "eval_type": "수시",
   "first_seen": "2026-11-27",
-  "kind": "검토변경",
+  "kind": "등급하향",
   "new_outlook": "",
   "new_rating": "B+",
   "new_watch": "하향검토",
@@ -541,6 +567,44 @@
   "pdf": {
    "method": "get",
    "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=uiCB0hTOn6B2LZ9bAtMnhtTb1M7Gomi1SfVKsMs7j1Y=&encSvcSeqNo=fBcHORNwNsoE072GeKPtYQ==&evalNo=4&rptNo=03&fileName=&compCd=313750&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "한국기업평가",
+  "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=420",
+  "watch_reason": ""
+ },
+ "한국기업평가|(주)엔켐|2026.12.02|B+|CCC||": {
+  "company": "(주)엔켐",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "CCC",
+  "new_watch": "하향검토",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=Zzsqk2lDiL7xhRrynLqjGSa60M9B5JZ4vaCBQ4eUD.4=&encSvcSeqNo=fBcHORNwNsoE072GeKPtYQ==&evalNo=5&rptNo=03&fileName=&compCd=313750&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "B+",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|(주)엔켐|2026.12.02||CCC|||watch|전환사채": {
+  "company": "(주)엔켐",
+  "date": "2026.12.02",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-03",
+  "instrument": "전환사채",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "CCC",
+  "new_watch": "하향검토",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=Zzsqk2lDiL7xhRrynLqjGSa60M9B5JZ4vaCBQ4eUD.4=&encSvcSeqNo=fBcHORNwNsoE072GeKPtYQ==&evalNo=5&rptNo=03&fileName=&compCd=313750&compNm="
   },
   "prev_outlook": "",
   "prev_rating": "",
@@ -648,6 +712,40 @@
   "prev_rating": "C",
   "source": "한국기업평가"
  },
+ "한국기업평가|뉴스타그린켐제일차(주)|2026.12.02|A1|A2+||": {
+  "company": "뉴스타그린켐제일차(주)",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=EAynsA88oOywXD2H0EWbxbIjTnQIPxVpaGpu1QQiBoQ=&encSvcSeqNo=ZWXC7EwTNbzk7p70yvlJpg==&evalNo=2&rptNo=03&fileName=&compCd=222492&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|델타컨버전스제일차(주)|2026.12.02|A1|A2+||": {
+  "company": "델타컨버전스제일차(주)",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=Kjf4lkS7INm5qqBq1g5tgGdOi9QzPmObep.F6eLY62o=&encSvcSeqNo=NpZg4HnT7XkkwBr1chmhJA==&evalNo=2&rptNo=03&fileName=&compCd=240603&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1",
+  "source": "한국기업평가"
+ },
  "한국기업평가|디비엠비피제칠차(주)|2026.11.23|A2-|A2||": {
   "company": "디비엠비피제칠차(주)",
   "date": "2026.11.23",
@@ -738,6 +836,40 @@
   "source": "한국기업평가",
   "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=420",
   "watch_reason": ""
+ },
+ "한국기업평가|롯데케미칼(주)|2026.12.01|A1|A2+||": {
+  "company": "롯데케미칼(주)",
+  "date": "2026.12.01",
+  "eval_type": "정기",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=Y6EaRBqSwPAE1d@rnSdn8IeE6YzwDbDGyN5RpENrfZI=&encSvcSeqNo=CSRTwdfW0s5BNYjbLBDDJg==&evalNo=2&rptNo=03&fileName=&compCd=317383&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|롯데케미칼(주)|2026.12.01|AA-|A+|부정적|안정적": {
+  "company": "롯데케미칼(주)",
+  "date": "2026.12.01",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "안정적",
+  "new_rating": "A+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=Y6EaRBqSwPAE1d@rnSdn8IeE6YzwDbDGyN5RpENrfZI=&encSvcSeqNo=vE.NXHKHFygB7r62WPBKUA==&evalNo=3&rptNo=03&fileName=&compCd=317383&compNm="
+  },
+  "prev_outlook": "부정적",
+  "prev_rating": "AA-",
+  "source": "한국기업평가"
  },
  "한국기업평가|베스트에이제이차(주)|2026.11.20|BBB-|BB+||": {
   "company": "베스트에이제이차(주)",
@@ -837,6 +969,23 @@
   },
   "prev_outlook": "",
   "prev_rating": "C",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|에이블원제삼차(주)|2026.12.02|A1|A2+||": {
+  "company": "에이블원제삼차(주)",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=wwzIBy4hGWJijwzxky5bY@PlSNYGpRi5v37KD9PtWko=&encSvcSeqNo=iXybFpeqobQE78xZEPSqZQ==&evalNo=2&rptNo=03&fileName=&compCd=240756&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1",
   "source": "한국기업평가"
  },
  "한국기업평가|에이치디건설기계(주)|2026.11.04|A|A+|긍정적|안정적": {
@@ -981,6 +1130,30 @@
   "prev_rating": "AA+",
   "source": "한국신용평가"
  },
+ "한국신용평가|뉴스타엘씨제일차|2026.12.02|A1 (sf)|A2+ (sf)||": {
+  "company": "뉴스타엘씨제일차",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+ (sf)",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261202-30.pdf",
+    "fileTitle": "뉴스타엘씨제일차",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261202"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1 (sf)",
+  "source": "한국신용평가"
+ },
  "한국신용평가|다올랩터제오차|2026.10.30|A2 (sf)|A2- (sf)||": {
   "company": "다올랩터제오차",
   "date": "2026.10.30",
@@ -1003,6 +1176,30 @@
   },
   "prev_outlook": "",
   "prev_rating": "A2 (sf)",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|델타컨버전스제일차|2026.12.02|A1 (sf)|A2+ (sf)||": {
+  "company": "델타컨버전스제일차",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+ (sf)",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261202-31.pdf",
+    "fileTitle": "델타컨버전스제일차",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261202"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1 (sf)",
   "source": "한국신용평가"
  },
  "한국신용평가|동화기업|2026.08.31|BBB+|BBB+|안정적|부정적": {
@@ -1078,6 +1275,78 @@
   "prev_rating": "BBB",
   "source": "한국신용평가"
  },
+ "한국신용평가|롯데케미칼|2026.12.01|A1|A2+||": {
+  "company": "롯데케미칼",
+  "date": "2026.12.01",
+  "eval_type": "정기",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261202-15.pdf",
+    "fileTitle": "롯데케미칼",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261201"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|롯데케미칼|2026.12.01|AA-|A+|부정적|안정적": {
+  "company": "롯데케미칼",
+  "date": "2026.12.01",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "안정적",
+  "new_rating": "A+",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261202-16.pdf",
+    "fileTitle": "롯데케미칼",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261201"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "부정적",
+  "prev_rating": "AA-",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|에스디비제십차|2026.12.02|A1 (sf)|A2+ (sf)||": {
+  "company": "에스디비제십차",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+ (sf)",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261202-27.pdf",
+    "fileTitle": "에스디비제십차",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261202"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1 (sf)",
+  "source": "한국신용평가"
+ },
  "한국신용평가|에스케이스퀘어|2026.10.28|AA+|AA+|안정적|긍정적": {
   "company": "에스케이스퀘어",
   "date": "2026.10.28",
@@ -1124,6 +1393,30 @@
   },
   "prev_outlook": "안정적",
   "prev_rating": "AA+",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|에이블원제삼차|2026.12.02|A1 (sf)|A2+ (sf)||": {
+  "company": "에이블원제삼차",
+  "date": "2026.12.02",
+  "eval_type": "수시",
+  "first_seen": "2026-12-03",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+ (sf)",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261202-29.pdf",
+    "fileTitle": "에이블원제삼차",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261202"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1 (sf)",
   "source": "한국신용평가"
  },
  "한국신용평가|에이치디건설기계|2026.11.04|A|A+|긍정적|안정적": {
