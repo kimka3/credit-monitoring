@@ -579,7 +579,7 @@
   "date": "2026.12.02",
   "eval_type": "수시",
   "first_seen": "2026-12-03",
-  "kind": "등급하향",
+  "kind": "검토변경",
   "new_outlook": "",
   "new_rating": "CCC",
   "new_watch": "하향검토",
@@ -589,7 +589,8 @@
   },
   "prev_outlook": "",
   "prev_rating": "B+",
-  "source": "한국기업평가"
+  "source": "한국기업평가",
+  "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=420"
  },
  "한국기업평가|(주)엔켐|2026.12.02||CCC|||watch|전환사채": {
   "company": "(주)엔켐",
