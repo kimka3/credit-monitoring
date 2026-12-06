@@ -1,7 +1,7 @@
 {
  "active_issues": {},
- "last_checked": "2026-12-04",
- "last_success": "2026-12-04",
+ "last_checked": "2026-12-07",
+ "last_success": "2026-12-07",
  "latest_sources": {
   "NICE SF": {
    "changes": 7,
@@ -11,9 +11,9 @@
    "raw": 12
   },
   "NICE Watch": {
-   "changes": 4,
+   "changes": 3,
    "latest_date": "2026.12.01",
-   "parsed": 4,
+   "parsed": 3,
    "raw": 16
   },
   "NICE 유동화익스포져": {
@@ -32,10 +32,10 @@
   },
   "한국기업평가": {
    "changes": 19,
-   "excluded_cancel": 71,
-   "latest_date": "2026.12.03",
-   "parsed": 726,
-   "raw": 797
+   "excluded_cancel": 65,
+   "latest_date": "2026.12.04",
+   "parsed": 682,
+   "raw": 747
   },
   "한국기업평가 Watch": {
    "changes": 1,
@@ -44,11 +44,11 @@
    "raw": 20
   },
   "한국신용평가": {
-   "changes": 10,
+   "changes": 9,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.03",
-   "parsed": 633,
-   "raw": 633
+   "latest_date": "2026.12.04",
+   "parsed": 564,
+   "raw": 564
   }
  },
  "sources": {
@@ -60,9 +60,9 @@
    "raw": 12
   },
   "NICE Watch": {
-   "changes": 4,
+   "changes": 3,
    "latest_date": "2026.12.01",
-   "parsed": 4,
+   "parsed": 3,
    "raw": 16
   },
   "NICE 유동화익스포져": {
@@ -81,10 +81,10 @@
   },
   "한국기업평가": {
    "changes": 19,
-   "excluded_cancel": 71,
-   "latest_date": "2026.12.03",
-   "parsed": 726,
-   "raw": 797
+   "excluded_cancel": 65,
+   "latest_date": "2026.12.04",
+   "parsed": 682,
+   "raw": 747
   },
   "한국기업평가 Watch": {
    "changes": 1,
@@ -93,11 +93,11 @@
    "raw": 20
   },
   "한국신용평가": {
-   "changes": 10,
+   "changes": 9,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.03",
-   "parsed": 633,
-   "raw": 633
+   "latest_date": "2026.12.04",
+   "parsed": 564,
+   "raw": 564
   }
  }
 }
