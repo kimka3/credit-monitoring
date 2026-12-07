@@ -1533,6 +1533,30 @@
   "prev_rating": "A2 (sf)",
   "source": "한국신용평가"
  },
+ "한국신용평가|컴투스홀딩스|2026.12.07|A3|A3-||": {
+  "company": "컴투스홀딩스",
+  "date": "2026.12.07",
+  "eval_type": "정기",
+  "first_seen": "2026-12-08",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A3-",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261207-11.pdf",
+    "fileTitle": "컴투스홀딩스",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261207"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A3",
+  "source": "한국신용평가"
+ },
  "한국신용평가|프라이머리제일차|2026.11.30|A3+ (sf)|A3 (sf)||": {
   "company": "프라이머리제일차",
   "date": "2026.11.30",
