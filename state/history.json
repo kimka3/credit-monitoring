@@ -240,6 +240,18 @@
   "prev_rating": "A-",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|(주)휴비스|2026.12.08|BBB+|BBB+|Stable|Negative": {
+  "company": "(주)휴비스",
+  "date": "2026.12.08",
+  "eval_type": "수시",
+  "first_seen": "2026-12-09",
+  "kind": "전망변경",
+  "new_outlook": "Negative",
+  "new_rating": "BBB+",
+  "prev_outlook": "Stable",
+  "prev_rating": "BBB+",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|금호타이어(주)|2026.09.11|A|A+|Positive|Stable": {
   "company": "금호타이어(주)",
   "date": "2026.09.11",
@@ -987,6 +999,23 @@
   },
   "prev_outlook": "",
   "prev_rating": "C",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|에스케이하이닉스(주)|2026.12.07|AA+|AA+|안정적|긍정적": {
+  "company": "에스케이하이닉스(주)",
+  "date": "2026.12.07",
+  "eval_type": "수시",
+  "first_seen": "2026-12-09",
+  "kind": "전망변경",
+  "new_outlook": "긍정적",
+  "new_rating": "AA+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=PkhMw0TP5Vg07nBywRNcjnOTaUOSHgKq4WzTl2LZj2s=&encSvcSeqNo=oxQorb@JpcGjaV7LDMQd6g==&evalNo=11&rptNo=03&fileName=&compCd=332477&compNm="
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "AA+",
   "source": "한국기업평가"
  },
  "한국기업평가|에이블원제삼차(주)|2026.12.02|A1|A2+||": {
