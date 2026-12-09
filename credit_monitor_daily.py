@@ -1232,13 +1232,17 @@ def latest_health() -> dict:
 
 
 def skip_backup_run() -> bool:
-    """NICE 원본 없이 들어온 실행(Vultr 08:27 예비 호출)은, 오늘 이미 경고 없이
-    끝난 실행이 있으면 건너뛴다. NICE가 해외 IP를 막는 동안 사내 PC가 NICE
-    원본을 넣어 먼저 실행하기 때문이다. 수동 실행은 force_run으로 강제한다."""
+    """NICE 원본 없이 들어온 실행(Vultr 08:27 예비 호출)은, 오늘 이미 전 채널
+    수집을 마친 실행이 있으면 건너뛴다. NICE가 해외 IP를 막는 동안 사내 PC가
+    NICE 원본을 넣어 먼저 실행하기 때문이다. 지연 공시 경고만 남은 날도 수집은
+    끝났으므로 건너뛴다. 다시 돌려도 NICE 차단 알림만 늘기 때문이다(2026-12-09).
+    수동 실행은 force_run으로 강제한다."""
     if (os.environ.get("GITHUB_ACTIONS") != "true" or os.environ.get("NICE_DISCLOSURES")
             or os.environ.get("FORCE_RUN") == "true"):
         return False
     health = latest_health()
+    if health.get("last_collected") == TODAY:
+        return True
     return health.get("last_success") == TODAY and not health.get("active_issues")
 
 
@@ -1262,7 +1266,8 @@ def run_monitor() -> int:
             d["notification_note"] = "기존 공시의 검토 상태 보완"
     print(f"  변동 {len(data)}건 중 신규 {len(fresh)}건 (기발송 {len(data) - len(fresh)}건 제외)")
 
-    issues = list(errors) + volume_issues(health, SOURCE_STATS, WATCH_FROM)
+    volume = volume_issues(health, SOURCE_STATS, WATCH_FROM)
+    issues = list(errors) + volume
     delayed = [r for r in fresh if health.get("last_success")
                and r.get("date", "").replace(".", "-") < health["last_success"]]
     if delayed:
@@ -1318,7 +1323,11 @@ def run_monitor() -> int:
         raise IntegrityError("웹 리포트가 생성되지 않았습니다")
     verify_persisted(data, HISTORY_PATH, STATE_PATH, report_path,
                      item_key, notification_key, RECORD_FIELDS)
-    write_json(HEALTH_PATH, update_health(health, issues, TODAY, dict(SOURCE_STATS)))
+    health = update_health(health, issues, TODAY, dict(SOURCE_STATS))
+    if not errors and not volume:
+        # 전 채널 수집·검증 완료. 지연 공시 경고는 남아도 예비 실행이 다시 돌 이유는 없다.
+        health["last_collected"] = TODAY
+    write_json(HEALTH_PATH, health)
     github_output("report_ready", "true")
     print(f"  수집/발송/웹 교차 검증 완료: {len(data)}건, {len(issues)}개 경고")
 

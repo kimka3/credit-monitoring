@@ -149,6 +149,13 @@ class RuntimeIntegrityTests(unittest.TestCase):
         self.assertIn('미발송 공시 발견',self.sender.call_args.args[0])
         self.assertIn(m.notification_key(ROW),checks.read_json(m.STATE_PATH,{}))
         self.assertIn(m.item_key(ROW),checks.read_json(m.HISTORY_PATH,{}))
+        # 지연 공시 경고만 있으면 수집은 완료로 기록한다 (예비 실행이 다시 돌지 않게).
+        self.assertEqual(checks.read_json(m.HEALTH_PATH,{}).get('last_collected'),m.TODAY)
+
+    def test_collection_failure_is_not_recorded_as_collected(self):
+        self.start(patch.object(m,'scrape_all',return_value=([],['NICE: 원본 2행 / 파싱 1행 불일치'],None)))
+        self.assertEqual(m.main(),1)
+        self.assertNotEqual(checks.read_json(m.HEALTH_PATH,{}).get('last_collected'),m.TODAY)
 
     def test_corrupt_history_is_not_erased(self):
         m.HISTORY_PATH.write_text('{broken',encoding='utf-8')

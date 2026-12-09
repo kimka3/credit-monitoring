@@ -106,6 +106,13 @@ class ActionsSkipTests(unittest.TestCase):
         result, _ = self.run_monitor(self.base_env(), {'last_success': '2026-01-01', 'active_issues': {}})
         self.assertEqual(result, 'ran')
 
+    def test_backup_trigger_skips_when_only_late_disclosure_warning_remains(self):
+        health = {'last_success': '2026-01-01', 'last_collected': m.TODAY,
+                  'active_issues': {'k': '보충조회에서 미발송 공시 발견 1건 (지연 공시/누락 가능)'}}
+        result, scrape = self.run_monitor(self.base_env(), health)
+        self.assertEqual(result, 0)
+        scrape.assert_not_called()
+
     def test_backup_trigger_runs_if_today_had_warnings(self):
         result, _ = self.run_monitor(self.base_env(), {'last_success': m.TODAY, 'active_issues': {'k': 'x'}})
         self.assertEqual(result, 'ran')
