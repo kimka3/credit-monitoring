@@ -113,6 +113,57 @@
   "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
   "watch_reason": "대주주/경영권 변경"
  },
+ "NICE신용평가|(주)애큐온캐피탈|2026.12.10||A2|||watch|CP": {
+  "company": "(주)애큐온캐피탈",
+  "date": "2026.12.10",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-11",
+  "instrument": "CP",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A2",
+  "new_watch": "상향검토",
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "NICE신용평가",
+  "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
+  "watch_reason": "대주주/경영권 변경"
+ },
+ "NICE신용평가|(주)애큐온캐피탈|2026.12.10||A2|||watch|STB": {
+  "company": "(주)애큐온캐피탈",
+  "date": "2026.12.10",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-11",
+  "instrument": "STB",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A2",
+  "new_watch": "상향검토",
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "NICE신용평가",
+  "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
+  "watch_reason": "대주주/경영권 변경"
+ },
+ "NICE신용평가|(주)애큐온캐피탈|2026.12.10||A|||watch|SB": {
+  "company": "(주)애큐온캐피탈",
+  "date": "2026.12.10",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-11",
+  "instrument": "SB",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A",
+  "new_watch": "상향검토",
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "NICE신용평가",
+  "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
+  "watch_reason": "대주주/경영권 변경"
+ },
  "NICE신용평가|(주)에코프로|2026.08.25|A-|A-|Stable|Negative": {
   "company": "(주)에코프로",
   "date": "2026.08.25",
@@ -188,6 +239,18 @@
   "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
   "watch_reason": "주요 이벤트(소송, 분식, 상폐 등) 발생"
  },
+ "NICE신용평가|(주)엔켐|2026.12.10|B-↓|D||": {
+  "company": "(주)엔켐",
+  "date": "2026.12.10",
+  "eval_type": "수시",
+  "first_seen": "2026-12-11",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "D",
+  "prev_outlook": "",
+  "prev_rating": "B-↓",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|(주)엘지화학|2026.11.25|AA+|AA|Negative|Stable": {
   "company": "(주)엘지화학",
   "date": "2026.11.25",
@@ -250,6 +313,30 @@
   "new_rating": "BBB+",
   "prev_outlook": "Stable",
   "prev_rating": "BBB+",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|(주)흥화|2026.12.10|A3|A3-||": {
+  "company": "(주)흥화",
+  "date": "2026.12.10",
+  "eval_type": "정기",
+  "first_seen": "2026-12-11",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A3-",
+  "prev_outlook": "",
+  "prev_rating": "A3",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|(주)흥화|2026.12.10|BBB|BBB-|Negative|Stable": {
+  "company": "(주)흥화",
+  "date": "2026.12.10",
+  "eval_type": "수시",
+  "first_seen": "2026-12-11",
+  "kind": "등급하향",
+  "new_outlook": "Stable",
+  "new_rating": "BBB-",
+  "prev_outlook": "Negative",
+  "prev_rating": "BBB",
   "source": "NICE신용평가"
  },
  "NICE신용평가|금호타이어(주)|2026.09.11|A|A+|Positive|Stable": {
@@ -591,7 +678,7 @@
   "date": "2026.12.02",
   "eval_type": "수시",
   "first_seen": "2026-12-03",
-  "kind": "검토변경",
+  "kind": "등급하향",
   "new_outlook": "",
   "new_rating": "CCC",
   "new_watch": "하향검토",
@@ -624,6 +711,23 @@
   "source": "한국기업평가",
   "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=420",
   "watch_reason": ""
+ },
+ "한국기업평가|(주)엔켐|2026.12.10|CCC|D||": {
+  "company": "(주)엔켐",
+  "date": "2026.12.10",
+  "eval_type": "수시",
+  "first_seen": "2026-12-11",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "D",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=tzArwjJHz@Ig3@OZRa80B2KHVGdbHVUFhBozq10Fizk=&encSvcSeqNo=fBcHORNwNsoE072GeKPtYQ==&evalNo=6&rptNo=03&fileName=&compCd=313750&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "CCC",
+  "source": "한국기업평가"
  },
  "한국기업평가|(주)풍산|2026.10.07|A+|AA-|긍정적|안정적": {
   "company": "(주)풍산",
@@ -1117,6 +1221,23 @@
   },
   "prev_outlook": "부정적",
   "prev_rating": "B+",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|한화엔진(주)|2026.12.09|BBB|BBB+|긍정적|긍정적": {
+  "company": "한화엔진(주)",
+  "date": "2026.12.09",
+  "eval_type": "수시",
+  "first_seen": "2026-12-11",
+  "kind": "등급상향",
+  "new_outlook": "긍정적",
+  "new_rating": "BBB+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=r7nL6O38xYxCUXLmeIRpQM7rpB3Z8YeagaZ557fE1AU=&encSvcSeqNo=4N7NpXXMSrhs5tZ54TqbUg==&evalNo=2&rptNo=03&fileName=&compCd=900905&compNm="
+  },
+  "prev_outlook": "긍정적",
+  "prev_rating": "BBB",
   "source": "한국기업평가"
  },
  "한국기업평가|한화오션(주)|2026.11.23|A-|A|긍정적|안정적": {

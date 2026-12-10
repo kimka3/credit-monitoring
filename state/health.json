@@ -1,6 +1,9 @@
 {
- "active_issues": {},
- "last_checked": "2026-12-10",
+ "active_issues": {
+  "7642c99fc0038b5068cc": "보충조회에서 미발송 공시 발견 1건 (지연 공시/누락 가능): 한화엔진(주) [2026.12.09]",
+  "88c7b96aa3feb6d90137": "한국기업평가 Watch: 수집량 급감/누락 의심 (직전 1행 → 현재 0행)"
+ },
+ "last_checked": "2026-12-11",
  "last_collected": "2026-12-10",
  "last_success": "2026-12-10",
  "latest_sources": {
@@ -12,9 +15,9 @@
    "raw": 12
   },
   "NICE Watch": {
-   "changes": 3,
-   "latest_date": "2026.12.01",
-   "parsed": 3,
+   "changes": 5,
+   "latest_date": "2026.12.10",
+   "parsed": 5,
    "raw": 16
   },
   "NICE 유동화익스포져": {
@@ -25,31 +28,31 @@
    "raw": 0
   },
   "NICE신용평가": {
-   "changes": 14,
+   "changes": 17,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.08",
-   "parsed": 71,
-   "raw": 71
+   "latest_date": "2026.12.10",
+   "parsed": 74,
+   "raw": 74
   },
   "한국기업평가": {
-   "changes": 20,
+   "changes": 22,
    "excluded_cancel": 71,
-   "latest_date": "2026.12.09",
-   "parsed": 737,
-   "raw": 808
+   "latest_date": "2026.12.10",
+   "parsed": 759,
+   "raw": 830
   },
   "한국기업평가 Watch": {
-   "changes": 1,
-   "latest_date": "2026.12.02",
-   "parsed": 1,
-   "raw": 20
+   "changes": 0,
+   "latest_date": "",
+   "parsed": 0,
+   "raw": 19
   },
   "한국신용평가": {
-   "changes": 11,
+   "changes": 10,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.09",
-   "parsed": 629,
-   "raw": 629
+   "latest_date": "2026.12.10",
+   "parsed": 630,
+   "raw": 630
   }
  },
  "sources": {
@@ -61,9 +64,9 @@
    "raw": 12
   },
   "NICE Watch": {
-   "changes": 3,
-   "latest_date": "2026.12.01",
-   "parsed": 3,
+   "changes": 5,
+   "latest_date": "2026.12.10",
+   "parsed": 5,
    "raw": 16
   },
   "NICE 유동화익스포져": {
@@ -74,18 +77,18 @@
    "raw": 0
   },
   "NICE신용평가": {
-   "changes": 14,
+   "changes": 17,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.08",
-   "parsed": 71,
-   "raw": 71
+   "latest_date": "2026.12.10",
+   "parsed": 74,
+   "raw": 74
   },
   "한국기업평가": {
-   "changes": 20,
+   "changes": 22,
    "excluded_cancel": 71,
-   "latest_date": "2026.12.09",
-   "parsed": 737,
-   "raw": 808
+   "latest_date": "2026.12.10",
+   "parsed": 759,
+   "raw": 830
   },
   "한국기업평가 Watch": {
    "changes": 1,
@@ -94,11 +97,11 @@
    "raw": 20
   },
   "한국신용평가": {
-   "changes": 11,
+   "changes": 10,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.09",
-   "parsed": 629,
-   "raw": 629
+   "latest_date": "2026.12.10",
+   "parsed": 630,
+   "raw": 630
   }
  }
 }
