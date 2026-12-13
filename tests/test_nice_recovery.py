@@ -18,6 +18,13 @@ def snapshot(now):
 
 
 class NiceRecoveryTests(unittest.TestCase):
+    def setUp(self):
+        # 발송 이력의 45일 보존 기준도 공시 예시와 같은 시점으로 고정한다.
+        dates = patch.multiple(m, NOW=datetime(2026, 10, 28, tzinfo=m.KST),
+                               WATCH_FROM='2026.09.28', TODAY='2026-10-28')
+        dates.start()
+        self.addCleanup(dates.stop)
+
     def test_bundle_backfill_requires_all_four_sources_before_delivery(self):
         rating = {'company': 'issuer', 'kind': '등급하향'}
         watch = {'company': 'issuer', 'kind': '검토변경'}
@@ -51,7 +58,7 @@ class NiceRecoveryTests(unittest.TestCase):
             old_health = (root / 'health.json').read_bytes()
             original_write = m.write_html
             with patch.multiple(m, STATE_PATH=root/'sent.json', HISTORY_PATH=root/'history.json',
-                                HEALTH_PATH=root/'health.json', WATCH_FROM='2026.09.28', TODAY='2026-10-28'), \
+                                HEALTH_PATH=root/'health.json'), \
                  patch.object(m, 'send_tg') as sender, \
                  patch.object(m, 'github_output') as outputs, \
                  patch.object(m, 'write_html', side_effect=lambda h,e:original_write(h,e,report)):
@@ -71,7 +78,7 @@ class NiceRecoveryTests(unittest.TestCase):
             root = Path(tmp)
             write_json(root/'health.json', {'active_issues': {'a': 'HTTP 400'}})
             with patch.multiple(m, STATE_PATH=root/'sent.json', HISTORY_PATH=root/'history.json',
-                                HEALTH_PATH=root/'health.json', WATCH_FROM='2026.09.28', TODAY='2026-10-28'), \
+                                HEALTH_PATH=root/'health.json'), \
                  patch.object(m, 'send_tg', side_effect=RuntimeError('unavailable')):
                 with self.assertRaises(RuntimeError):
                     recover(snapshot(datetime.now(timezone.utc)))

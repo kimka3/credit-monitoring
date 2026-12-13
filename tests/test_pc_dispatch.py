@@ -117,6 +117,17 @@ class ActionsSkipTests(unittest.TestCase):
         result, _ = self.run_monitor(self.base_env(), {'last_success': m.TODAY, 'active_issues': {'k': 'x'}})
         self.assertEqual(result, 'ran')
 
+    def test_backup_reuses_only_verified_same_day_nice_sources(self):
+        stats = {name: {'raw': 10, 'parsed': 2, 'changes': 1} for name in m.NICE_SOURCES}
+        health = {'nice_verified': m.TODAY, 'latest_sources': stats}
+        with patch.dict(os.environ, self.base_env()):
+            self.assertEqual(m.verified_nice_today(health), stats)
+            self.assertFalse(m.verified_nice_today(dict(health, nice_verified='2000-01-01')))
+            self.assertFalse(m.verified_nice_today(dict(health, latest_sources={'NICE Watch': {}})))
+        for env in (self.base_env(FORCE_RUN='true'), self.base_env(NICE_DISCLOSURES='QUJD')):
+            with patch.dict(os.environ, env):
+                self.assertFalse(m.verified_nice_today(health))
+
     def test_run_with_nice_tables_is_never_skipped(self):
         result, _ = self.run_monitor(self.base_env(NICE_DISCLOSURES='QUJD'), {'last_success': m.TODAY, 'active_issues': {}})
         self.assertEqual(result, 'ran')

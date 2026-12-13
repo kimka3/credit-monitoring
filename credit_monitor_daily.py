@@ -735,7 +735,7 @@ def fetch_nice_watch(session):
     return changed
 
 
-def fetch_kr_watch(session):
+def fetch_kr_watch(session, disclosures=()):
     r = session.get(KR_WATCH_URL, params={"MENU_ID": "420", "CONTENTS_NO": "1", "SITE_NO": "2"}, timeout=TIMEOUT)
     r.raise_for_status()
     blocks = r.json().get("data")
@@ -743,6 +743,11 @@ def fetch_kr_watch(session):
         raise StructureError("한국기업평가 Watch data 블록이 없습니다")
     items = json_tables(blocks, "한국기업평가 Watch", ("data1", "data2"))
     hist = load_history()
+    # 당일 공시는 아직 이력에 없다. 동일한 검토 공시는 상품명을 보완해 한 번만 보낸다.
+    current = {item_key(d): d for d in disclosures
+               if d["source"] == "한국기업평가" and d.get("new_watch")}
+    for key, row in current.items():
+        hist[key] = {**hist.get(key, {}), **row}
     results = []
     for row in items:
         date = row.get("RGDT") or ""
@@ -755,10 +760,13 @@ def fetch_kr_watch(session):
         status = watch_name(row.get("CRAL_NM") or row.get("CRAL_CD") or "")
         if not company or not is_valid_rating(rating) or not status:
             raise StructureError("한국기업평가 Watch 필수 필드가 없습니다")
-        previous = [h for h in hist.values() if h.get("source") == "한국기업평가"
+        instrument = row.get("BOND_KIND_KRNM") or ""
+        previous = [h for key, h in hist.items() if h.get("source") == "한국기업평가"
                     and h.get("company") == company and h.get("date") == date
-                    and (not h.get("instrument") or h["instrument"] == row.get("BOND_KIND_KRNM"))
+                    and (not h.get("instrument") or h["instrument"] == instrument)
+                    and (key not in current or h["new_watch"] == status)
                     and clean_rating(h.get("new_rating", "")) == clean_rating(rating)]
+        previous.sort(key=lambda h: not h.get("instrument"))
         # 종전 등급/전망을 알고 있는 기존 이력은 같은 키로 보완한다.
         entry = dict(previous[0]) if previous else dict(source="한국기업평가",
             company=company, date=date, prev_rating="", new_rating=rating,
@@ -769,16 +777,13 @@ def fetch_kr_watch(session):
                      opn_file=row.get("RTNG_OPN_FILE_NM") or "",
                      svc_id=row.get("SVC_ID") or "", eval_seq=row.get("EVAL_SEQNO"),
                      comp_cd=row.get("COMP_CD") or "", pdfs=[])
-        # 기존에 알려진 상품 구분이 없는 종전 이력은 키를 바꾸지 않는다.
-        if not previous:
-            entry["instrument"] = row.get("BOND_KIND_KRNM") or ""
-        entry["kind"] = change_kind(entry) if not previous else "검토변경"
+        entry["instrument"] = instrument
+        entry["kind"] = change_kind(entry) if entry.get("prev_rating") else "검토변경"
+        hist[item_key(entry)] = entry
         results.append(entry)
     # 같은 등급의 CP/STB나 여러 회차는 종전 이력의 단위로 중복 제거한다.
     by_key = {item_key(x): x for x in results}
     changed = list(by_key.values())
-    for x in changed:
-        x["kind"] = "검토변경"
     SOURCE_STATS["한국기업평가 Watch"] = {"raw": len(items), "parsed": len(results), "changes": len(changed)}
     SOURCE_STATS["한국기업평가 Watch"]["latest_date"] = max((r.get("date", "") for r in results), default="")
     attach_kr_pdfs(changed)
@@ -789,10 +794,27 @@ def fetch_kr_watch(session):
 # --------------------------------------------------------------------------
 #  수집 — 3회 재시도
 # --------------------------------------------------------------------------
-def scrape_all():
+NICE_SOURCES = {"NICE신용평가", "NICE SF", "NICE 유동화익스포져", "NICE Watch"}
+
+
+def verified_nice_today(health):
+    """다른 채널 재시도 시 오늘 이미 발송·저장 검증까지 끝낸 NICE만 재사용한다."""
+    if (os.environ.get("GITHUB_ACTIONS") != "true" or os.environ.get("NICE_DISCLOSURES")
+            or os.environ.get("FORCE_RUN") == "true" or health.get("nice_verified") != TODAY):
+        return {}
+    stats = health.get("latest_sources", {})
+    if not NICE_SOURCES.issubset(stats):
+        return {}
+    return {label: stats[label] for label in NICE_SOURCES}
+
+
+def scrape_all(prior_nice=None):
     session = requests.Session()
     session.headers.update(HEADERS)
     all_data, errors = [], []
+    if prior_nice:
+        SOURCE_STATS.update(prior_nice)
+        print("  예비 실행: 오늘 발송·저장 검증을 마친 NICE 4종의 결과 유지")
     nice_session = session
     bundle = os.environ.get("NICE_DISCLOSURES", "")
     if bundle:
@@ -805,11 +827,17 @@ def scrape_all():
 
     for fetcher in (fetch_kr, fetch_kis, fetch_nice, fetch_nice_sf, fetch_nice_exposure,
                     fetch_kr_watch, fetch_nice_watch):
+        is_nice = fetcher in (fetch_nice, fetch_nice_sf, fetch_nice_exposure, fetch_nice_watch)
+        if is_nice and prior_nice:
+            continue
         last_err = None
         for attempt in range(RETRIES):
             try:
-                source_session = nice_session if fetcher in (fetch_nice, fetch_nice_sf, fetch_nice_exposure, fetch_nice_watch) else session
-                all_data.extend(fetcher(source_session))
+                source_session = nice_session if is_nice else session
+                if fetcher is fetch_kr_watch:
+                    all_data.extend(fetch_kr_watch(session, all_data))
+                else:
+                    all_data.extend(fetcher(source_session))
                 last_err = None
                 break
             except Exception as exc:
@@ -823,8 +851,7 @@ def scrape_all():
             errors.append(f"{fetcher.__name__}: {type(last_err).__name__}: {last_err}")
 
     print(f"\n  === 3사 합계: 변동 {len(all_data)}건, 실패 {len(errors)}곳 ===")
-    required = {"한국기업평가", "한국신용평가", "NICE신용평가", "NICE SF",
-                "NICE 유동화익스포져", "한국기업평가 Watch", "NICE Watch"}
+    required = NICE_SOURCES | {"한국기업평가", "한국신용평가", "한국기업평가 Watch"}
     for label in sorted(required - SOURCE_STATS.keys()):
         errors.append(f"{label}: 수집 검증 결과 미완료")
     # 리포트를 같은 세션으로 받아야 쿠키가 유지된다.
@@ -1249,6 +1276,7 @@ def skip_backup_run() -> bool:
 def run_monitor() -> int:
     SOURCE_STATS.clear()
     health = read_json(HEALTH_PATH, {})
+    reused_nice = verified_nice_today(health) if STATE_PATH.exists() and HISTORY_PATH.exists() else {}
     # 깨진 전송/변동 이력을 비우고 덮어쓰지 않는다.
     state = load_state()
     load_history()
@@ -1257,7 +1285,7 @@ def run_monitor() -> int:
     print("=" * 60)
 
     print("\n[1/6] 3사 수집...")
-    data, errors, session = scrape_all()
+    data, errors, session = scrape_all(reused_nice)
 
     print("\n[2/6] 기존 발송분 제외...")
     fresh = [d for d in data if notification_key(d) not in state]
@@ -1278,7 +1306,7 @@ def run_monitor() -> int:
     print("\n[3/6] 브리핑 작성...")
     if fresh:
         briefing = analyze(fresh)
-    elif not issues:
+    elif not issues and not reused_nice:
         briefing = f"📊 [{TODAY}] 신용등급 변동 브리핑\n\n✅ 신규 등급변동 내역이 없습니다."
     else:
         briefing = ""
@@ -1324,9 +1352,15 @@ def run_monitor() -> int:
     verify_persisted(data, HISTORY_PATH, STATE_PATH, report_path,
                      item_key, notification_key, RECORD_FIELDS)
     health = update_health(health, issues, TODAY, dict(SOURCE_STATS))
+    if (NICE_SOURCES.issubset(SOURCE_STATS)
+            and not any(msg.startswith(("fetch_nice", "NICE")) for msg in errors + volume)):
+        health["nice_verified"] = TODAY
+    else:
+        health.pop("nice_verified", None)
     if not errors and not volume:
-        # 전 채널 수집·검증 완료. 지연 공시 경고는 남아도 예비 실행이 다시 돌 이유는 없다.
         health["last_collected"] = TODAY
+    elif health.get("last_collected") == TODAY:
+        health.pop("last_collected", None)
     write_json(HEALTH_PATH, health)
     github_output("report_ready", "true")
     print(f"  수집/발송/웹 교차 검증 완료: {len(data)}건, {len(issues)}개 경고")
@@ -1360,6 +1394,9 @@ def main() -> int:
             health = {}
         if pending_alerts(health, [message]):
             send_tg(f"⚠️ [{TODAY}] 신용등급 모니터링 누락 방지 경고\n{message}\n정상적인 변동 없음으로 판단하지 마세요.")
+        health.pop("nice_verified", None)
+        if health.get("last_collected") == TODAY:
+            health.pop("last_collected")
         write_json(HEALTH_PATH, update_health(health, [message], TODAY, dict(SOURCE_STATS)))
         mark_failure_handled()
         print(message)

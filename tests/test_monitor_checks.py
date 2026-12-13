@@ -108,6 +108,16 @@ class SourceIntegrityTests(unittest.TestCase):
         self.assertEqual(len(checks.volume_issues(health,{'NICE Watch':{'parsed':0}},'2026.09.28')),1)
         self.assertEqual(checks.volume_issues(health,{'NICE Watch':{'parsed':0}},'2026.10.14'),[])
 
+    def test_watch_window_empties_but_active_list_is_still_present(self):
+        label = '한국기업평가 Watch'
+        health = {'sources': {label: {'raw': 20, 'parsed': 1, 'latest_date': '2026.12.02'}}}
+        def check(raw):
+            return checks.volume_issues(health, {label: {'raw': raw, 'parsed': 0}}, '2026.11.11')
+        self.assertEqual(check(19), [])
+        self.assertTrue(check(0))
+        self.assertTrue(check(2))
+        self.assertTrue(check(20))
+
 
 class RuntimeIntegrityTests(unittest.TestCase):
     def setUp(self):
@@ -156,6 +166,20 @@ class RuntimeIntegrityTests(unittest.TestCase):
         self.start(patch.object(m,'scrape_all',return_value=([],['NICE: 원본 2행 / 파싱 1행 불일치'],None)))
         self.assertEqual(m.main(),1)
         self.assertNotEqual(checks.read_json(m.HEALTH_PATH,{}).get('last_collected'),m.TODAY)
+
+    def test_other_source_retry_preserves_verified_nice_but_not_failed_nice(self):
+        def scrape(prior):
+            m.SOURCE_STATS.update({name: {'raw': 1, 'parsed': 1} for name in m.NICE_SOURCES})
+            return [dict(ROW)], errors, None
+        errors = ['한국기업평가 Watch: 수집 검증 결과 미완료']
+        self.start(patch.object(m, 'scrape_all', side_effect=scrape))
+        self.assertEqual(m.main(), 1)
+        health = checks.read_json(m.HEALTH_PATH, {})
+        self.assertEqual(health['nice_verified'], m.TODAY)
+        self.assertNotIn('last_collected', health)
+        errors = ['fetch_nice: HTTP 400']
+        self.assertEqual(m.main(), 1)
+        self.assertNotIn('nice_verified', checks.read_json(m.HEALTH_PATH, {}))
 
     def test_corrupt_history_is_not_erased(self):
         m.HISTORY_PATH.write_text('{broken',encoding='utf-8')

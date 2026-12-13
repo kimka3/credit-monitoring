@@ -70,6 +70,27 @@ class WatchTests(unittest.TestCase):
         with self.assertRaises(m.IntegrityError):
             m.fetch_kr_watch(Session(data={'data':{}}))
 
+    def test_current_kr_disclosure_matches_only_one_instrument_and_is_stable(self):
+        first = KR['data']['data1']['Data'][0]
+        second = dict(first, BOND_KIND_KRNM='전자단기사채')
+        current = dict(OLD, new_watch='상향검토', kind='검토변경')
+        def collect(rows, history):
+            data = dict(data=dict(data1=dict(Data=rows), data2=dict(Data=[])))
+            with patch.object(m, 'load_history', return_value=history):
+                return m.fetch_kr_watch(Session(data=data), [current])
+        rows = collect([first, second], {})
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(m.item_key(rows[0]), m.item_key(current))
+        self.assertEqual({r['instrument'] for r in rows}, {'기업어음', '전자단기사채'})
+        again = collect([second, first], {m.item_key(r): r for r in rows})
+        self.assertEqual({m.notification_key(r) for r in again}, {m.notification_key(r) for r in rows})
+
+    def test_watch_enrichment_preserves_downgrade(self):
+        current = dict(OLD, prev_rating='A1', new_watch='상향검토', kind='등급하향')
+        with patch.object(m, 'load_history', return_value={}):
+            row = m.fetch_kr_watch(Session(data=KR), [current])[0]
+        self.assertEqual(row['kind'], '등급하향')
+
     def test_active_watch_alone_is_not_a_new_change(self):
         row=dict(OLD,new_watch='상향검토',change_code='0')
         self.assertEqual(m.filter_changes([row]),[])
