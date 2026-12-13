@@ -596,6 +596,65 @@
   "prev_rating": "A2-",
   "source": "NICE신용평가"
  },
+ "한국기업평가|(주)대동|2026.12.11|A3|A3||": {
+  "company": "(주)대동",
+  "date": "2026.12.11",
+  "eval_type": "정기",
+  "first_seen": "2026-12-14",
+  "instrument": "기업어음",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A3",
+  "new_watch": "하향검토",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=CgbWWCj.Eo1LxUfiAQfNStiJHahb0ikys@3ChebAJX4=&encSvcSeqNo=oXOn2qA6WpLUKRrMS.3txQ==&evalNo=2&rptNo=03&fileName=&compCd=325423&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A3",
+  "source": "한국기업평가",
+  "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=420"
+ },
+ "한국기업평가|(주)대동|2026.12.11|BBB|BBB|안정적|": {
+  "company": "(주)대동",
+  "date": "2026.12.11",
+  "eval_type": "수시",
+  "first_seen": "2026-12-14",
+  "instrument": "사모일반사채",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "BBB",
+  "new_watch": "하향검토",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=CgbWWCj.Eo1LxUfiAQfNStiJHahb0ikys@3ChebAJX4=&encSvcSeqNo=DmpCji3M45y4XWHMVMe0GA==&evalNo=3&rptNo=03&fileName=&compCd=325423&compNm="
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "BBB",
+  "source": "한국기업평가",
+  "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=420"
+ },
+ "한국기업평가|(주)대동|2026.12.11||A3|||watch|전자단기사채": {
+  "company": "(주)대동",
+  "date": "2026.12.11",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-14",
+  "instrument": "전자단기사채",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A3",
+  "new_watch": "하향검토",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=CgbWWCj.Eo1LxUfiAQfNStiJHahb0ikys@3ChebAJX4=&encSvcSeqNo=@ct@FMHP27q3WMhn6s7Apg==&evalNo=2&rptNo=03&fileName=&compCd=325423&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "한국기업평가",
+  "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=420",
+  "watch_reason": ""
+ },
  "한국기업평가|(주)애큐온캐피탈|2026.10.01|A2|A2||": {
   "company": "(주)애큐온캐피탈",
   "date": "2026.10.01",
@@ -813,6 +872,25 @@
   "prev_rating": "AA",
   "source": "한국기업평가"
  },
+ "한국기업평가|그레이트하모니제사차(주)|2026.12.11|A3|A3||": {
+  "company": "그레이트하모니제사차(주)",
+  "date": "2026.12.11",
+  "eval_type": "수시",
+  "first_seen": "2026-12-14",
+  "instrument": "ABSTB",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A3",
+  "new_watch": "하향검토",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=zdkCAU031bB4PAsnN6sLtadx@S.2aAg@DALzkJFC7yQ=&encSvcSeqNo=QkoT.KIGtRPoL7RgqpFISg==&evalNo=2&rptNo=03&fileName=&compCd=238922&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A3",
+  "source": "한국기업평가",
+  "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=420"
+ },
  "한국기업평가|금호타이어(주)|2026.09.10|A|A+|긍정적|안정적": {
   "company": "금호타이어(주)",
   "date": "2026.09.10",
@@ -913,6 +991,25 @@
   "prev_outlook": "",
   "prev_rating": "A2-",
   "source": "한국기업평가"
+ },
+ "한국기업평가|럭키스타제일차(주)|2026.12.11|A3|A3||": {
+  "company": "럭키스타제일차(주)",
+  "date": "2026.12.11",
+  "eval_type": "수시",
+  "first_seen": "2026-12-14",
+  "instrument": "ABCP",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A3",
+  "new_watch": "하향검토",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=R6ZfuMjK@zQigU5hWgOOa.9kbuCmZoGD@bBb6virfqA=&encSvcSeqNo=zYF3fo1PamRcCqW@2A9WPA==&evalNo=2&rptNo=03&fileName=&compCd=234660&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A3",
+  "source": "한국기업평가",
+  "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=420"
  },
  "한국기업평가|롯데손해보험(주)|2026.10.13|A-|A-|부정적|": {
   "company": "롯데손해보험(주)",
