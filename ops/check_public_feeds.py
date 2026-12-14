@@ -14,7 +14,8 @@ def check(url):
             print('PUBLIC', r.geturl().split('?')[0], r.status, len(body),
                   title[1].strip()[:80] if title else '', '기업명' in body, '등급감시부호' in body)
     except HTTPError as exc:
-        print('PUBLIC', url.split('?')[0], exc.code)
+        code = re.search(rb'\b[A-F0-9]{32}\b', exc.read(4096))
+        print('PUBLIC', url, exc.code, code[0].decode() if code else '')
     except OSError as exc:
         print('PUBLIC', url.split('?')[0], type(exc).__name__, str(exc)[:150])
 
@@ -22,7 +23,7 @@ def check(url):
 today = datetime.now(timezone(timedelta(hours=9))).date()
 params = urlencode(dict(today=today, cmpCd='', strDate=today - timedelta(days=30),
                         endDate=today, ratingGubn='RO', searchType='0'))
-check('https://www.nicerating.com/disclosure/totalWatchList.do')
-check('https://www.nicerating.com/disclosure/ratingChangeList.do?' + params)
-check('https://m.nicerating.com:444/disclosure/ratingChangeList.do')
-check('https://www.nicerating.co.kr/')
+base = 'https://www.nicerating.com/datacenter/'
+check(base + 'ratingMonitoringprediction.do?' + urlencode(dict(strDate=today, cond1='2')))
+for kind in ('0', '6', '7'):
+    check(base + 'chgCreditRatingBond.do?' + params[:-1] + kind)
