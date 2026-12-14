@@ -167,6 +167,60 @@ class RuntimeIntegrityTests(unittest.TestCase):
         self.assertEqual(m.main(),1)
         self.assertNotEqual(checks.read_json(m.HEALTH_PATH,{}).get('last_collected'),m.TODAY)
 
+    def test_github_rejection_defers_without_sending_or_overwriting(self):
+        self.start(patch.dict('os.environ', {'NICE_FIRST':'true', 'GITHUB_ACTIONS':'true',
+                                            'NICE_DISCLOSURES':''}))
+        response = m.requests.Response()
+        response.status_code = 400
+        response._content = b'Invalid request ' + b'A' * 32
+        self.start(patch.object(m.requests.Session, 'get', return_value=response))
+        saved = {'last_success':'2000-01-01'}
+        checks.write_json(m.HEALTH_PATH, saved)
+        self.assertEqual(m.main(), 0)
+        self.assertEqual(m.check_nice(), 1)
+        self.sender.assert_not_called()
+        self.assertEqual(checks.read_json(m.HEALTH_PATH, {}), saved)
+        self.assertFalse(m.HISTORY_PATH.exists())
+        self.assertFalse(m.STATE_PATH.exists())
+
+    def test_direct_only_publishes_complete_tables_once(self):
+        from test_watch import NICE, Session
+        self.start(patch.dict('os.environ', {'NICE_FIRST':'true', 'GITHUB_ACTIONS':'true',
+                                            'NICE_DISCLOSURES':''}))
+        self.start(patch.multiple(m, WATCH_FROM='2026.09.28', TODAY='2026-10-28',
+                                  NOW=m.NOW.replace(year=2026, month=10, day=28)))
+        ordinary = ('<h2>채권 <strong>0건</strong></h2><table><tr><th>기업명</th>'
+                    '<th>등급확정일</th></tr><tr><td>등록된 정보가 없습니다.</td></tr></table>')
+        get = self.start(patch.object(m.requests.Session, 'get',
+                                      side_effect=[Session(ordinary) for _ in range(3)] + [Session(NICE)]))
+        def record(label):
+            def fetch(*args):
+                m.SOURCE_STATS[label] = {'raw': 1, 'parsed': 1}
+                return []
+            return fetch
+        self.start(patch.multiple(m, fetch_kr=record('한국기업평가'), fetch_kis=record('한국신용평가'),
+                                  fetch_kr_watch=record('한국기업평가 Watch')))
+        self.assertEqual(m.main(), 0)
+        self.assertEqual(get.call_count, 4)
+        health = checks.read_json(m.HEALTH_PATH, {})
+        self.assertEqual(health['nice_origin'], 'github')
+        self.assertEqual(health['nice_verified'], m.TODAY)
+        self.assertEqual(health['last_collected'], m.TODAY)
+        self.assertEqual(health['latest_sources']['NICE Watch']['parsed'], 2)
+        self.sender.assert_called_once()
+
+    def test_diagnostic_rejects_missing_or_truncated_watch(self):
+        self.start(patch.object(m,'fetch_nice',return_value=[]))
+        self.start(patch.object(m,'fetch_nice_watch',return_value=[]))
+        m.SOURCE_STATS.update({k:{'raw':1, 'parsed':1} for k in m.NICE_SOURCES})
+        self.assertEqual(m.check_nice(), 1)
+        def partial(session):
+            m.SOURCE_STATS.update({k:{'raw':0,'parsed':0} for k in m.NICE_SOURCES})
+            return []
+        checks.write_json(m.HEALTH_PATH, {'sources':{'NICE Watch':{'raw':10,'parsed':2}}})
+        with patch.object(m,'fetch_nice_watch',side_effect=partial):
+            self.assertEqual(m.check_nice(), 1)
+
     def test_other_source_retry_preserves_verified_nice_but_not_failed_nice(self):
         def scrape(prior):
             m.SOURCE_STATS.update({name: {'raw': 1, 'parsed': 1} for name in m.NICE_SOURCES})

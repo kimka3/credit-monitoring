@@ -128,9 +128,20 @@ class ActionsSkipTests(unittest.TestCase):
             with patch.dict(os.environ, env):
                 self.assertFalse(m.verified_nice_today(health))
 
-    def test_run_with_nice_tables_is_never_skipped(self):
+    def test_supplied_tables_are_processed_without_verified_github_collection(self):
         result, _ = self.run_monitor(self.base_env(NICE_DISCLOSURES='QUJD'), {'last_success': m.TODAY, 'active_issues': {}})
         self.assertEqual(result, 'ran')
+
+    def test_late_backup_after_github_is_skipped_only_on_complete_day(self):
+        health = dict(last_collected=m.TODAY, nice_verified=m.TODAY, nice_origin='github')
+        env = self.base_env(NICE_DISCLOSURES='QUJD')
+        result, scrape = self.run_monitor(env, health)
+        self.assertEqual(result, 0)
+        scrape.assert_not_called()
+        for change in (dict(last_collected='2000-01-01'), dict(nice_origin='supplied'),
+                       dict(nice_verified='2000-01-01')):
+            self.assertEqual(self.run_monitor(env, dict(health, **change))[0], 'ran')
+        self.assertEqual(self.run_monitor(dict(env, FORCE_RUN='true'), health)[0], 'ran')
 
     def test_manual_force_is_never_skipped(self):
         result, _ = self.run_monitor(self.base_env(FORCE_RUN='true'), {'last_success': m.TODAY, 'active_issues': {}})

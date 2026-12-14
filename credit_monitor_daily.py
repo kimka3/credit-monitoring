@@ -571,7 +571,7 @@ def fetch_kis(session):
 #  NICE신용평가 (HTML) — 30일 조회
 #  파라미터 없이 호출하면 항상 빈 결과. ratingGubn: R=등급, O=전망, RO=둘다
 # --------------------------------------------------------------------------
-def fetch_nice(session, search_type="0"):
+def fetch_nice(session, search_type="0", *, include_pdfs=True):
     print("  [NICE신용평가] 수집 중...")
     r = session.get(
         NICE_LIST_URL,
@@ -638,7 +638,8 @@ def fetch_nice(session, search_type="0"):
     validate_html_count(r.text, raw_count, label)
     changed = checked_changes(results, label)
     SOURCE_STATS[label].update(raw=raw_count, excluded_cancel=n_cancel)
-    attach_nice_pdfs(session, changed)
+    if include_pdfs:
+        attach_nice_pdfs(session, changed)
     n_pdf = sum(len(c.get("pdfs") or []) for c in changed)
     print(f"  [NICE신용평가] 원본 {len(results)}건 -> 변동 {len(changed)}건"
           f", 리포트 {n_pdf}개 매칭 ({NICE_FROM}~{TODAY})")
@@ -797,6 +798,49 @@ def fetch_kr_watch(session, disclosures=()):
 NICE_SOURCES = {"NICE신용평가", "NICE SF", "NICE 유동화익스포져", "NICE Watch"}
 
 
+class NiceUnavailable(Exception):
+    """첫 시도에서 NICE 원본 4종의 완전성을 확인하지 못했다."""
+
+
+def direct_nice(session):
+    """외부 입력이나 당일 캐시 없이 운영 파서로 4종을 모두 확인한다."""
+    rows = []
+    for label in NICE_SOURCES:
+        SOURCE_STATS.pop(label, None)
+    try:
+        for kind in ("0", "6", "7"):
+            rows.extend(fetch_nice(session, kind, include_pdfs=False))
+        rows.extend(fetch_nice_watch(session))
+    except requests.HTTPError as exc:
+        response = exc.response
+        if response is None:
+            raise NiceUnavailable("HTTP 오류") from exc
+        code = re.search(rb"\b[A-Fa-f0-9]{32}\b", response.content[:8192])
+        ref = f" (문의 코드 {code[0].decode()})" if code else ""
+        raise NiceUnavailable(f"HTTP {response.status_code}{ref}") from exc
+    except (requests.RequestException, IntegrityError) as exc:
+        raise NiceUnavailable(type(exc).__name__) from exc
+    if not NICE_SOURCES.issubset(SOURCE_STATS):
+        raise NiceUnavailable("수집 검증 결과 누락")
+    stats = {key: SOURCE_STATS[key] for key in NICE_SOURCES}
+    if volume_issues(read_json(HEALTH_PATH, {}), stats, WATCH_FROM):
+        raise NiceUnavailable("원본 수집량 급감")
+    print("  NICE 직접 수집 검증 완료:", {k: v["raw"] for k, v in stats.items()})
+    return rows
+
+
+def check_nice():
+    SOURCE_STATS.clear()
+    with requests.Session() as session:
+        session.headers.update(HEADERS)
+        try:
+            direct_nice(session)
+        except NiceUnavailable as exc:
+            print(f"::error::NICE 직접 수집 미완료 — {exc}")
+            return 1
+    return 0
+
+
 def verified_nice_today(health):
     """다른 채널 재시도 시 오늘 이미 발송·저장 검증까지 끝낸 NICE만 재사용한다."""
     if (os.environ.get("GITHUB_ACTIONS") != "true" or os.environ.get("NICE_DISCLOSURES")
@@ -817,6 +861,14 @@ def scrape_all(prior_nice=None):
         print("  예비 실행: 오늘 발송·저장 검증을 마친 NICE 4종의 결과 유지")
     nice_session = session
     bundle = os.environ.get("NICE_DISCLOSURES", "")
+    first = os.environ.get("NICE_FIRST") == "true" and not bundle and not prior_nice
+    if first:
+        try:
+            all_data.extend(direct_nice(session))
+        except NiceUnavailable:
+            session.close()
+            raise
+        attach_nice_pdfs(session, [r for r in all_data if r.get("event_type") != "watch_registration"])
     if bundle:
         from nice_feed import DisclosureSession
         try:
@@ -828,7 +880,7 @@ def scrape_all(prior_nice=None):
     for fetcher in (fetch_kr, fetch_kis, fetch_nice, fetch_nice_sf, fetch_nice_exposure,
                     fetch_kr_watch, fetch_nice_watch):
         is_nice = fetcher in (fetch_nice, fetch_nice_sf, fetch_nice_exposure, fetch_nice_watch)
-        if is_nice and prior_nice:
+        if is_nice and (prior_nice or first):
             continue
         last_err = None
         for attempt in range(RETRIES):
@@ -1259,15 +1311,14 @@ def latest_health() -> dict:
 
 
 def skip_backup_run() -> bool:
-    """NICE 원본 없이 들어온 실행(Vultr 08:27 예비 호출)은, 오늘 이미 전 채널
-    수집을 마친 실행이 있으면 건너뛴다. NICE가 해외 IP를 막는 동안 사내 PC가
-    NICE 원본을 넣어 먼저 실행하기 때문이다. 지연 공시 경고만 남은 날도 수집은
-    끝났으므로 건너뛴다. 다시 돌려도 NICE 차단 알림만 늘기 때문이다(2026-12-09).
-    수동 실행은 force_run으로 강제한다."""
-    if (os.environ.get("GITHUB_ACTIONS") != "true" or os.environ.get("NICE_DISCLOSURES")
-            or os.environ.get("FORCE_RUN") == "true"):
+    """당일 수집 완료 후 예약·예비 호출의 중복 발송을 막는다."""
+    if os.environ.get("GITHUB_ACTIONS") != "true" or os.environ.get("FORCE_RUN") == "true":
         return False
     health = latest_health()
+    if os.environ.get("NICE_DISCLOSURES"):
+        # 직접 수집이 완료된 경우에만 뒤늦게 도착한 예비 원본을 생략한다.
+        return (health.get("last_collected") == health.get("nice_verified") == TODAY
+                and health.get("nice_origin") == "github")
     if health.get("last_collected") == TODAY:
         return True
     return health.get("last_success") == TODAY and not health.get("active_issues")
@@ -1355,8 +1406,12 @@ def run_monitor() -> int:
     if (NICE_SOURCES.issubset(SOURCE_STATS)
             and not any(msg.startswith(("fetch_nice", "NICE")) for msg in errors + volume)):
         health["nice_verified"] = TODAY
+        if not reused_nice:
+            health["nice_origin"] = ("supplied" if os.environ.get("NICE_DISCLOSURES") else
+                                     "github" if os.environ.get("GITHUB_ACTIONS") == "true" else "local")
     else:
         health.pop("nice_verified", None)
+        health.pop("nice_origin", None)
     if not errors and not volume:
         health["last_collected"] = TODAY
     elif health.get("last_collected") == TODAY:
@@ -1386,6 +1441,11 @@ def github_output(name, value):
 def main() -> int:
     try:
         return run_monitor()
+    except NiceUnavailable as exc:
+        # 08:05에만 이 경로를 사용한다. 예비 실행은 정상 경고·발송 로직으로 처리한다.
+        print(f"::warning::NICE 직접 수집 미완료 — {exc}. 발송·저장 보류, 후속 실행에서 재확인합니다.")
+        github_output("nice_deferred", "true")
+        return 0
     except Exception as exc:
         message = f"실행/저장 검증 실패: {type(exc).__name__}: {exc}"
         try:
@@ -1395,6 +1455,7 @@ def main() -> int:
         if pending_alerts(health, [message]):
             send_tg(f"⚠️ [{TODAY}] 신용등급 모니터링 누락 방지 경고\n{message}\n정상적인 변동 없음으로 판단하지 마세요.")
         health.pop("nice_verified", None)
+        health.pop("nice_origin", None)
         if health.get("last_collected") == TODAY:
             health.pop("last_collected")
         write_json(HEALTH_PATH, update_health(health, [message], TODAY, dict(SOURCE_STATS)))
@@ -1413,4 +1474,4 @@ def cli() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(cli())
+    sys.exit(check_nice() if sys.argv[1:] == ["--check-nice"] else cli())

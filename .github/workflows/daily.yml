@@ -1,10 +1,14 @@
 name: Daily Credit Monitor
 
 on:
-  # 사내 PC 예약 작업이 월~금 08:15에 NICE 원본을 넣어 호출하고(NICE가 해외 IP를 막음),
-  # Vultr systemd timer가 08:27에 예비로 호출한다. 예비 호출은 오늘 이미 정상 완료된
-  # 실행이 있으면 건너뛴다. GitHub schedule은 장시간 지연될 수 있어 사용하지 않는다.
-  workflow_dispatch:        # 사내 PC, Vultr 및 수동 실행
+  # 첫 실행은 NICE 4종 직접 조회가 검증될 때만 발송한다.
+  # 두 번째 실행까지 미완료라면 정상 수집분과 누락 경고를 함께 처리한다.
+  schedule:
+    - cron: '5 8 * * 1-5'
+      timezone: 'Asia/Seoul'
+    - cron: '37 8 * * 1-5'
+      timezone: 'Asia/Seoul'
+  workflow_dispatch:        # 기존 예비 호출 및 수동 복구
     inputs:
       nice_disclosures:
         description: '국내에서 수집한 NICE 공시 4종 (사내 PC 예약 작업이 넣음)'
@@ -31,7 +35,8 @@ permissions:
 
 concurrency:
   group: credit-monitor
-  cancel-in-progress: false   # 중복 실행 방지. 겹치면 같은 건이 두 번 발송된다.
+  queue: max   # 예약 실행이 겹쳐도 대기 중인 복구 요청을 취소하지 않는다.
+  cancel-in-progress: false
 
 jobs:
   monitor:
@@ -40,6 +45,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}  # 대기 중 앞 실행에서 추가한 발송 이력까지 반영
 
       - uses: actions/setup-python@v7
         with:
@@ -62,6 +69,7 @@ jobs:
           NICE_DISCLOSURES: ${{ inputs.nice_disclosures }}
           NICE_BACKFILL_ONLY: ${{ inputs.nice_backfill_only }}
           FORCE_RUN: ${{ inputs.force_run }}
+          NICE_FIRST: ${{ github.event_name == 'schedule' && github.event.schedule == '5 8 * * 1-5' }}
         run: |
           if [ "$NICE_BACKFILL_ONLY" = "true" ]; then
             python ops/recover_nice_watch.py --bundle
