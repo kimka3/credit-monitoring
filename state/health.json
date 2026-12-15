@@ -1,19 +1,36 @@
 {
- "active_issues": {
-  "205a4cb7112156084311": "보충조회에서 미발송 공시 발견 1건 (지연 공시/누락 가능): 에이치케이이노엔 [2026.12.14]",
-  "597483330b254368123b": "fetch_nice_watch: ConnectTimeout: HTTPSConnectionPool(host='www.nicerating.com', port=443): Max retries exceeded with url: /disclosure/totalWatchList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nicerating.com', port=443) at 0x7dd6cf9b6660>, 'Connection to www.nicerating.com timed out. (connect timeout=30)'))",
-  "604bacb4feba05e6ff81": "fetch_nice_sf: ConnectTimeout: HTTPSConnectionPool(host='www.nicerating.com', port=443): Max retries exceeded with url: /disclosure/ratingChangeList.do?today=2026-12-16&cmpCd=&strDate=2026-11-16&endDate=2026-12-16&ratingGubn=RO&searchType=6 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nicerating.com', port=443) at 0x7dd6cfa84dd0>, 'Connection to www.nicerating.com timed out. (connect timeout=30)'))",
-  "8e5af89da3e076861607": "NICE SF: 수집 검증 결과 미완료",
-  "9ffe41930ae7ad27681a": "fetch_nice_exposure: ConnectTimeout: HTTPSConnectionPool(host='www.nicerating.com', port=443): Max retries exceeded with url: /disclosure/ratingChangeList.do?today=2026-12-16&cmpCd=&strDate=2026-11-16&endDate=2026-12-16&ratingGubn=RO&searchType=7 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nicerating.com', port=443) at 0x7dd6cfa856a0>, 'Connection to www.nicerating.com timed out. (connect timeout=30)'))",
-  "a9b9cb69fb6608c33c8d": "fetch_nice: ConnectTimeout: HTTPSConnectionPool(host='www.nicerating.com', port=443): Max retries exceeded with url: /disclosure/ratingChangeList.do?today=2026-12-16&cmpCd=&strDate=2026-11-16&endDate=2026-12-16&ratingGubn=RO&searchType=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nicerating.com', port=443) at 0x7dd6cfa84440>, 'Connection to www.nicerating.com timed out. (connect timeout=30)'))",
-  "b7229f4b9cfb72e386d2": "NICE신용평가: 수집 검증 결과 미완료",
-  "d7ce49381ee093d908ef": "NICE Watch: 수집 검증 결과 미완료",
-  "ef9664662b7842c5eeed": "NICE 유동화익스포져: 수집 검증 결과 미완료"
- },
+ "active_issues": {},
  "last_checked": "2026-12-16",
- "last_collected": "2026-12-15",
- "last_success": "2026-12-15",
+ "last_collected": "2026-12-16",
+ "last_success": "2026-12-16",
  "latest_sources": {
+  "NICE SF": {
+   "changes": 7,
+   "excluded_cancel": 0,
+   "latest_date": "2026.12.02",
+   "parsed": 12,
+   "raw": 12
+  },
+  "NICE Watch": {
+   "changes": 9,
+   "latest_date": "2026.12.14",
+   "parsed": 9,
+   "raw": 20
+  },
+  "NICE 유동화익스포져": {
+   "changes": 0,
+   "excluded_cancel": 0,
+   "latest_date": "",
+   "parsed": 0,
+   "raw": 0
+  },
+  "NICE신용평가": {
+   "changes": 17,
+   "excluded_cancel": 0,
+   "latest_date": "2026.12.10",
+   "parsed": 74,
+   "raw": 74
+  },
   "한국기업평가": {
    "changes": 25,
    "excluded_cancel": 70,
@@ -35,6 +52,8 @@
    "raw": 685
   }
  },
+ "nice_origin": "supplied",
+ "nice_verified": "2026-12-16",
  "sources": {
   "NICE SF": {
    "changes": 7,
