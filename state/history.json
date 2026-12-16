@@ -1673,6 +1673,54 @@
   "prev_rating": "AA-",
   "source": "한국신용평가"
  },
+ "한국신용평가|비케이디에스미라클제이|2026.12.16|A3 (sf)↑|A1 (sf)||": {
+  "company": "비케이디에스미라클제이",
+  "date": "2026.12.16",
+  "eval_type": "수시",
+  "first_seen": "2026-12-17",
+  "kind": "등급상향",
+  "new_outlook": "",
+  "new_rating": "A1 (sf)",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261216-42.pdf",
+    "fileTitle": "비케이디에스미라클제이",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261216"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A3 (sf)↑",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|어센트배방제일차|2026.12.16|A1 (sf)|A2+ (sf)||": {
+  "company": "어센트배방제일차",
+  "date": "2026.12.16",
+  "eval_type": "본",
+  "first_seen": "2026-12-17",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2+ (sf)",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261216-26.pdf",
+    "fileTitle": "어센트배방제일차",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261216"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A1 (sf)",
+  "source": "한국신용평가"
+ },
  "한국신용평가|에스디비제십차|2026.12.02|A1 (sf)|A2+ (sf)||": {
   "company": "에스디비제십차",
   "date": "2026.12.02",
