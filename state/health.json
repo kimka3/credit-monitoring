@@ -1,25 +1,44 @@
 {
  "active_issues": {
-  "20c56af836449c3c5879": "fetch_nice_watch: HTTPError: 400 Client Error: Bad Request for url: https://www.nicerating.com/disclosure/totalWatchList.do",
-  "26d5ceb1d4259356ba6a": "fetch_nice: HTTPError: 400 Client Error: Bad Request for url: https://www.nicerating.com/disclosure/ratingChangeList.do?today=2026-12-21&cmpCd=&strDate=2026-11-21&endDate=2026-12-21&ratingGubn=RO&searchType=0",
-  "79af5374b27133c19158": "fetch_nice_exposure: HTTPError: 400 Client Error: Bad Request for url: https://www.nicerating.com/disclosure/ratingChangeList.do?today=2026-12-21&cmpCd=&strDate=2026-11-21&endDate=2026-12-21&ratingGubn=RO&searchType=7",
-  "88c7b96aa3feb6d90137": "한국기업평가 Watch: 수집량 급감/누락 의심 (직전 5행 → 현재 0행)",
-  "8e5af89da3e076861607": "NICE SF: 수집 검증 결과 미완료",
-  "b7229f4b9cfb72e386d2": "NICE신용평가: 수집 검증 결과 미완료",
-  "c480e9eb060f2bc4a67b": "fetch_nice_sf: HTTPError: 400 Client Error: Bad Request for url: https://www.nicerating.com/disclosure/ratingChangeList.do?today=2026-12-21&cmpCd=&strDate=2026-11-21&endDate=2026-12-21&ratingGubn=RO&searchType=6",
-  "d7ce49381ee093d908ef": "NICE Watch: 수집 검증 결과 미완료",
-  "ef9664662b7842c5eeed": "NICE 유동화익스포져: 수집 검증 결과 미완료"
+  "88c7b96aa3feb6d90137": "한국기업평가 Watch: 수집량 급감/누락 의심 (직전 5행 → 현재 0행)"
  },
  "last_checked": "2026-12-21",
  "last_collected": "2026-12-18",
  "last_success": "2026-12-17",
  "latest_sources": {
+  "NICE SF": {
+   "changes": 15,
+   "excluded_cancel": 0,
+   "latest_date": "2026.12.18",
+   "parsed": 20,
+   "raw": 20
+  },
+  "NICE Watch": {
+   "changes": 8,
+   "latest_date": "2026.12.18",
+   "parsed": 8,
+   "raw": 15
+  },
+  "NICE 유동화익스포져": {
+   "changes": 0,
+   "excluded_cancel": 0,
+   "latest_date": "",
+   "parsed": 0,
+   "raw": 0
+  },
+  "NICE신용평가": {
+   "changes": 21,
+   "excluded_cancel": 0,
+   "latest_date": "2026.12.18",
+   "parsed": 103,
+   "raw": 103
+  },
   "한국기업평가": {
    "changes": 45,
-   "excluded_cancel": 64,
+   "excluded_cancel": 66,
    "latest_date": "2026.12.21",
-   "parsed": 821,
-   "raw": 885
+   "parsed": 838,
+   "raw": 904
   },
   "한국기업평가 Watch": {
    "changes": 0,
@@ -30,24 +49,26 @@
   "한국신용평가": {
    "changes": 17,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.18",
-   "parsed": 715,
-   "raw": 715
+   "latest_date": "2026.12.21",
+   "parsed": 730,
+   "raw": 730
   }
  },
+ "nice_origin": "supplied",
+ "nice_verified": "2026-12-21",
  "sources": {
   "NICE SF": {
-   "changes": 7,
+   "changes": 15,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.02",
-   "parsed": 12,
-   "raw": 12
+   "latest_date": "2026.12.18",
+   "parsed": 20,
+   "raw": 20
   },
   "NICE Watch": {
-   "changes": 9,
-   "latest_date": "2026.12.14",
-   "parsed": 9,
-   "raw": 19
+   "changes": 8,
+   "latest_date": "2026.12.18",
+   "parsed": 8,
+   "raw": 15
   },
   "NICE 유동화익스포져": {
    "changes": 0,
@@ -57,18 +78,18 @@
    "raw": 0
   },
   "NICE신용평가": {
-   "changes": 17,
+   "changes": 21,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.10",
-   "parsed": 74,
-   "raw": 74
+   "latest_date": "2026.12.18",
+   "parsed": 103,
+   "raw": 103
   },
   "한국기업평가": {
    "changes": 45,
-   "excluded_cancel": 64,
+   "excluded_cancel": 66,
    "latest_date": "2026.12.21",
-   "parsed": 821,
-   "raw": 885
+   "parsed": 838,
+   "raw": 904
   },
   "한국기업평가 Watch": {
    "changes": 5,
@@ -79,9 +100,9 @@
   "한국신용평가": {
    "changes": 17,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.18",
-   "parsed": 715,
-   "raw": 715
+   "latest_date": "2026.12.21",
+   "parsed": 730,
+   "raw": 730
   }
  }
 }

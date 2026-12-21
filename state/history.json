@@ -50,6 +50,42 @@
   "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
   "watch_reason": "주요 계열사/계열전반 신용위험 변동 또는 전망"
  },
+ "NICE신용평가|(주)대동|2026.12.18|A3↓|B-↓||": {
+  "company": "(주)대동",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "kind": "등급변경",
+  "new_outlook": "",
+  "new_rating": "B-↓",
+  "prev_outlook": "",
+  "prev_rating": "A3↓",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|(주)대동|2026.12.18|B-↓|D||": {
+  "company": "(주)대동",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "D",
+  "prev_outlook": "",
+  "prev_rating": "B-↓",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|(주)대동|2026.12.18|BBB↓|B-↓||": {
+  "company": "(주)대동",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "B-↓",
+  "prev_outlook": "",
+  "prev_rating": "BBB↓",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|(주)대한항공|2026.12.01|A|A+|Positive|Stable": {
   "company": "(주)대한항공",
   "date": "2026.12.01",
@@ -407,6 +443,32 @@
   "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
   "watch_reason": "거래참가자의 신용도 변화(SF)"
  },
+ "NICE신용평가|그레이트하모니제사차(주)|2026.12.18|A3 (sf)↓|B- (sf)↓|||instrument:SF": {
+  "company": "그레이트하모니제사차(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "instrument": "SF",
+  "kind": "등급변경",
+  "new_outlook": "",
+  "new_rating": "B- (sf)↓",
+  "prev_outlook": "",
+  "prev_rating": "A3 (sf)↓",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|그레이트하모니제사차(주)|2026.12.18|B- (sf)↓|C (sf)|||instrument:SF": {
+  "company": "그레이트하모니제사차(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "instrument": "SF",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "C (sf)",
+  "prev_outlook": "",
+  "prev_rating": "B- (sf)↓",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|금호타이어(주)|2026.09.11|A|A+|Positive|Stable": {
   "company": "금호타이어(주)",
   "date": "2026.09.11",
@@ -475,6 +537,23 @@
   "prev_rating": "A2- (sf)",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|디알제십팔차(주)|2026.12.18||A2+|||watch|ABSTB": {
+  "company": "디알제십팔차(주)",
+  "date": "2026.12.18",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-21",
+  "instrument": "ABSTB",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A2+",
+  "new_watch": "하향검토",
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "NICE신용평가",
+  "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
+  "watch_reason": "거래참가자의 신용도 변화(SF)"
+ },
  "NICE신용평가|럭키스타제일차(주)|2026.12.14||A3|||watch|ABCP": {
   "company": "럭키스타제일차(주)",
   "date": "2026.12.14",
@@ -485,6 +564,49 @@
   "kind": "검토변경",
   "new_outlook": "",
   "new_rating": "A3",
+  "new_watch": "하향검토",
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "NICE신용평가",
+  "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
+  "watch_reason": "거래참가자의 신용도 변화(SF)"
+ },
+ "NICE신용평가|럭키스타제일차(주)|2026.12.18|A3 (sf)↓|B- (sf)↓|||instrument:SF": {
+  "company": "럭키스타제일차(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "instrument": "SF",
+  "kind": "등급변경",
+  "new_outlook": "",
+  "new_rating": "B- (sf)↓",
+  "prev_outlook": "",
+  "prev_rating": "A3 (sf)↓",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|럭키스타제일차(주)|2026.12.18|B- (sf)↓|C (sf)|||instrument:SF": {
+  "company": "럭키스타제일차(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "instrument": "SF",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "C (sf)",
+  "prev_outlook": "",
+  "prev_rating": "B- (sf)↓",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|럭키스타제일차(주)|2026.12.18||B-|||watch|ABCP": {
+  "company": "럭키스타제일차(주)",
+  "date": "2026.12.18",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-21",
+  "instrument": "ABCP",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "B-",
   "new_watch": "하향검토",
   "prev_outlook": "",
   "prev_rating": "",
@@ -514,6 +636,19 @@
   "new_rating": "A+",
   "prev_outlook": "Negative",
   "prev_rating": "AA-",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|비케이케이디에이치제일차(주)|2026.12.18|A3 (sf)↑|A1 (sf)|||instrument:SF": {
+  "company": "비케이케이디에이치제일차(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "instrument": "SF",
+  "kind": "등급상향",
+  "new_outlook": "",
+  "new_rating": "A1 (sf)",
+  "prev_outlook": "",
+  "prev_rating": "A3 (sf)↑",
   "source": "NICE신용평가"
  },
  "NICE신용평가|삼성중공업(주)|2026.11.26|A-|A|Positive|Stable": {
@@ -579,6 +714,57 @@
   "prev_rating": "A1 (sf)",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|에스케이인천석유화학(주)|2026.12.18||A+|||watch|SB": {
+  "company": "에스케이인천석유화학(주)",
+  "date": "2026.12.18",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-21",
+  "instrument": "SB",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A+",
+  "new_watch": "하향검토",
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "NICE신용평가",
+  "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
+  "watch_reason": "대주주/경영권 변경"
+ },
+ "NICE신용평가|에스케이인천석유화학(주)|2026.12.18||A2+|||watch|CP": {
+  "company": "에스케이인천석유화학(주)",
+  "date": "2026.12.18",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-21",
+  "instrument": "CP",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A2+",
+  "new_watch": "하향검토",
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "NICE신용평가",
+  "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
+  "watch_reason": "대주주/경영권 변경"
+ },
+ "NICE신용평가|에스케이인천석유화학(주)|2026.12.18||A|||watch|HB": {
+  "company": "에스케이인천석유화학(주)",
+  "date": "2026.12.18",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-21",
+  "instrument": "HB",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A",
+  "new_watch": "하향검토",
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "NICE신용평가",
+  "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
+  "watch_reason": "대주주/경영권 변경"
+ },
  "NICE신용평가|에이치디건설기계(주)|2026.11.09|A|A+|Positive|Stable": {
   "company": "에이치디건설기계(주)",
   "date": "2026.11.09",
@@ -607,6 +793,18 @@
   "prev_rating": "AA-",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|엘지전자(주)|2026.12.18|AA|AA|Stable|Positive": {
+  "company": "엘지전자(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "kind": "전망변경",
+  "new_outlook": "Positive",
+  "new_rating": "AA",
+  "prev_outlook": "Stable",
+  "prev_rating": "AA",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|일신건영(주)|2026.09.09|BB+|BB+|Positive|Stable": {
   "company": "일신건영(주)",
   "date": "2026.09.09",
@@ -621,6 +819,19 @@
   },
   "prev_outlook": "Positive",
   "prev_rating": "BB+",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|플라잉메가캐리어제삼차(주)|2026.12.18|A3 (sf)↑|A2+ (sf)|||instrument:SF": {
+  "company": "플라잉메가캐리어제삼차(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "instrument": "SF",
+  "kind": "등급상향",
+  "new_outlook": "",
+  "new_rating": "A2+ (sf)",
+  "prev_outlook": "",
+  "prev_rating": "A3 (sf)↑",
   "source": "NICE신용평가"
  },
  "NICE신용평가|플라잉메가캐리어제이차(주)|2026.11.05||A3|||watch|ABSTB": {
@@ -640,6 +851,19 @@
   "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
   "watch_reason": "거래참가자의 신용도 변화(SF)"
  },
+ "NICE신용평가|플라잉메가캐리어제이차(주)|2026.12.18|A3 (sf)↑|A2+ (sf)|||instrument:SF": {
+  "company": "플라잉메가캐리어제이차(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "instrument": "SF",
+  "kind": "등급상향",
+  "new_outlook": "",
+  "new_rating": "A2+ (sf)",
+  "prev_outlook": "",
+  "prev_rating": "A3 (sf)↑",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|플라잉메가캐리어제일차(주)|2026.11.18||A3|||watch|ABSTB": {
   "company": "플라잉메가캐리어제일차(주)",
   "date": "2026.11.18",
@@ -656,6 +880,31 @@
   "source": "NICE신용평가",
   "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
   "watch_reason": "거래참가자의 신용도 변화(SF)"
+ },
+ "NICE신용평가|플라잉메가캐리어제일차(주)|2026.12.18|A3 (sf)↑|A2+ (sf)|||instrument:SF": {
+  "company": "플라잉메가캐리어제일차(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "instrument": "SF",
+  "kind": "등급상향",
+  "new_outlook": "",
+  "new_rating": "A2+ (sf)",
+  "prev_outlook": "",
+  "prev_rating": "A3 (sf)↑",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|한화엔진(주)|2026.12.18|BBB+|BBB+|Stable|Positive": {
+  "company": "한화엔진(주)",
+  "date": "2026.12.18",
+  "eval_type": "수시",
+  "first_seen": "2026-12-21",
+  "kind": "전망변경",
+  "new_outlook": "Positive",
+  "new_rating": "BBB+",
+  "prev_outlook": "Stable",
+  "prev_rating": "BBB+",
+  "source": "NICE신용평가"
  },
  "NICE신용평가|한화오션(주)|2026.11.26|A-|A|Positive|Stable": {
   "company": "한화오션(주)",
