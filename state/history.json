@@ -469,6 +469,19 @@
   "prev_rating": "B- (sf)↓",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|그레이트하모니제사차(주)|2026.12.21|C (sf)|D (sf)|||instrument:SF": {
+  "company": "그레이트하모니제사차(주)",
+  "date": "2026.12.21",
+  "eval_type": "수시",
+  "first_seen": "2026-12-22",
+  "instrument": "SF",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "D (sf)",
+  "prev_outlook": "",
+  "prev_rating": "C (sf)",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|금호타이어(주)|2026.09.11|A|A+|Positive|Stable": {
   "company": "금호타이어(주)",
   "date": "2026.09.11",
