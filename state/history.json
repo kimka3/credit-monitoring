@@ -390,6 +390,18 @@
   "prev_rating": "A-",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|(주)형지엘리트|2026.12.22|B+|B|Negative|Negative": {
+  "company": "(주)형지엘리트",
+  "date": "2026.12.22",
+  "eval_type": "정기",
+  "first_seen": "2026-12-23",
+  "kind": "등급하향",
+  "new_outlook": "Negative",
+  "new_rating": "B",
+  "prev_outlook": "Negative",
+  "prev_rating": "B+",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|(주)휴비스|2026.12.08|BBB+|BBB+|Stable|Negative": {
   "company": "(주)휴비스",
   "date": "2026.12.08",
@@ -794,11 +806,47 @@
   "prev_rating": "A",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|에이치디한국조선해양(주)|2026.12.22|AA-|AA-|Stable|Positive": {
+  "company": "에이치디한국조선해양(주)",
+  "date": "2026.12.22",
+  "eval_type": "수시",
+  "first_seen": "2026-12-23",
+  "kind": "전망변경",
+  "new_outlook": "Positive",
+  "new_rating": "AA-",
+  "prev_outlook": "Stable",
+  "prev_rating": "AA-",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|에이치디현대(주)|2026.12.22|AA-|AA-|Stable|Positive": {
+  "company": "에이치디현대(주)",
+  "date": "2026.12.22",
+  "eval_type": "수시",
+  "first_seen": "2026-12-23",
+  "kind": "전망변경",
+  "new_outlook": "Positive",
+  "new_rating": "AA-",
+  "prev_outlook": "Stable",
+  "prev_rating": "AA-",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|에이치디현대오일뱅크(주)|2026.11.25|AA-|AA-|Stable|Positive": {
   "company": "에이치디현대오일뱅크(주)",
   "date": "2026.11.25",
   "eval_type": "수시",
   "first_seen": "2026-11-26",
+  "kind": "전망변경",
+  "new_outlook": "Positive",
+  "new_rating": "AA-",
+  "prev_outlook": "Stable",
+  "prev_rating": "AA-",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|에이치디현대중공업(주)|2026.12.22|AA-|AA-|Stable|Positive": {
+  "company": "에이치디현대중공업(주)",
+  "date": "2026.12.22",
+  "eval_type": "수시",
+  "first_seen": "2026-12-23",
   "kind": "전망변경",
   "new_outlook": "Positive",
   "new_rating": "AA-",
@@ -1889,6 +1937,23 @@
   "prev_rating": "C",
   "source": "한국기업평가"
  },
+ "한국기업평가|에이치케이이노엔(주)|2026.12.22|A|A|안정적|긍정적": {
+  "company": "에이치케이이노엔(주)",
+  "date": "2026.12.22",
+  "eval_type": "수시",
+  "first_seen": "2026-12-23",
+  "kind": "전망변경",
+  "new_outlook": "긍정적",
+  "new_rating": "A",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=MlgkmMmGTx2fCyFa@GClamxtwZ5wM.UcJtpTOvVSWw4=&encSvcSeqNo=1KOk2yvaJ5CnCi3V7JLRew==&evalNo=4&rptNo=03&fileName=&compCd=311968&compNm="
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "A",
+  "source": "한국기업평가"
+ },
  "한국기업평가|엔케이블루제일차(주)|2026.11.20|BBB-|BB+||": {
   "company": "엔케이블루제일차(주)",
   "date": "2026.11.20",
@@ -2331,6 +2396,54 @@
   },
   "prev_outlook": "부정적",
   "prev_rating": "AA-",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|무림페이퍼|2026.12.22|A-|BBB+|부정적|안정적": {
+  "company": "무림페이퍼",
+  "date": "2026.12.22",
+  "eval_type": "수시",
+  "first_seen": "2026-12-23",
+  "kind": "등급하향",
+  "new_outlook": "안정적",
+  "new_rating": "BBB+",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261222-71.pdf",
+    "fileTitle": "무림페이퍼",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261222"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "부정적",
+  "prev_rating": "A-",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|비바리퍼블리카|2026.12.22|A2|A2+||": {
+  "company": "비바리퍼블리카",
+  "date": "2026.12.22",
+  "eval_type": "정기",
+  "first_seen": "2026-12-23",
+  "kind": "등급상향",
+  "new_outlook": "",
+  "new_rating": "A2+",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261222-53.pdf",
+    "fileTitle": "비바리퍼블리카",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261222"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A2",
   "source": "한국신용평가"
  },
  "한국신용평가|비케이디에스미라클제이|2026.12.16|A3 (sf)↑|A1 (sf)||": {

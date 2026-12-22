@@ -2,7 +2,7 @@
  "active_issues": {
   "88c7b96aa3feb6d90137": "한국기업평가 Watch: 수집량 급감/누락 의심 (직전 5행 → 현재 0행)"
  },
- "last_checked": "2026-12-22",
+ "last_checked": "2026-12-23",
  "last_collected": "2026-12-18",
  "last_success": "2026-12-17",
  "latest_sources": {
@@ -27,18 +27,18 @@
    "raw": 0
   },
   "NICE신용평가": {
-   "changes": 21,
+   "changes": 25,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.18",
-   "parsed": 103,
-   "raw": 103
+   "latest_date": "2026.12.22",
+   "parsed": 118,
+   "raw": 118
   },
   "한국기업평가": {
-   "changes": 45,
-   "excluded_cancel": 66,
-   "latest_date": "2026.12.21",
-   "parsed": 847,
-   "raw": 913
+   "changes": 46,
+   "excluded_cancel": 67,
+   "latest_date": "2026.12.22",
+   "parsed": 898,
+   "raw": 965
   },
   "한국기업평가 Watch": {
    "changes": 0,
@@ -47,15 +47,15 @@
    "raw": 12
   },
   "한국신용평가": {
-   "changes": 17,
+   "changes": 19,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.21",
-   "parsed": 751,
-   "raw": 751
+   "latest_date": "2026.12.22",
+   "parsed": 811,
+   "raw": 811
   }
  },
  "nice_origin": "supplied",
- "nice_verified": "2026-12-22",
+ "nice_verified": "2026-12-23",
  "sources": {
   "NICE SF": {
    "changes": 16,
@@ -78,18 +78,18 @@
    "raw": 0
   },
   "NICE신용평가": {
-   "changes": 21,
+   "changes": 25,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.18",
-   "parsed": 103,
-   "raw": 103
+   "latest_date": "2026.12.22",
+   "parsed": 118,
+   "raw": 118
   },
   "한국기업평가": {
-   "changes": 45,
-   "excluded_cancel": 66,
-   "latest_date": "2026.12.21",
-   "parsed": 847,
-   "raw": 913
+   "changes": 46,
+   "excluded_cancel": 67,
+   "latest_date": "2026.12.22",
+   "parsed": 898,
+   "raw": 965
   },
   "한국기업평가 Watch": {
    "changes": 5,
@@ -98,11 +98,11 @@
    "raw": 22
   },
   "한국신용평가": {
-   "changes": 17,
+   "changes": 19,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.21",
-   "parsed": 751,
-   "raw": 751
+   "latest_date": "2026.12.22",
+   "parsed": 811,
+   "raw": 811
   }
  }
 }
