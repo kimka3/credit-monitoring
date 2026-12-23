@@ -268,6 +268,18 @@
   "prev_rating": "A-",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|(주)에코프로|2026.12.23|A-|BBB+|Negative|Stable": {
+  "company": "(주)에코프로",
+  "date": "2026.12.23",
+  "eval_type": "수시",
+  "first_seen": "2026-12-24",
+  "kind": "등급하향",
+  "new_outlook": "Stable",
+  "new_rating": "BBB+",
+  "prev_outlook": "Negative",
+  "prev_rating": "A-",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|(주)엔켐|2026.11.20|BB|BB-↓|Negative|": {
   "company": "(주)엔켐",
   "date": "2026.11.20",
@@ -663,6 +675,18 @@
   "prev_rating": "AA-",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|롯데하이마트(주)|2026.12.23|A+|A+|Stable|Negative": {
+  "company": "롯데하이마트(주)",
+  "date": "2026.12.23",
+  "eval_type": "수시",
+  "first_seen": "2026-12-24",
+  "kind": "전망변경",
+  "new_outlook": "Negative",
+  "new_rating": "A+",
+  "prev_outlook": "Stable",
+  "prev_rating": "A+",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|비케이케이디에이치제일차(주)|2026.12.18|A3 (sf)↑|A1 (sf)|||instrument:SF": {
   "company": "비케이케이디에이치제일차(주)",
   "date": "2026.12.18",
@@ -854,6 +878,18 @@
   "prev_rating": "AA-",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|에이치에스효성더클래스(주)|2026.12.23|A3|A3-||": {
+  "company": "에이치에스효성더클래스(주)",
+  "date": "2026.12.23",
+  "eval_type": "정기",
+  "first_seen": "2026-12-24",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A3-",
+  "prev_outlook": "",
+  "prev_rating": "A3",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|엘지전자(주)|2026.12.18|AA|AA|Stable|Positive": {
   "company": "엘지전자(주)",
   "date": "2026.12.18",
@@ -880,6 +916,31 @@
   },
   "prev_outlook": "Positive",
   "prev_rating": "BB+",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|제네프제일차(주)|2026.12.23|A3 (sf)|A3- (sf)|||instrument:SF": {
+  "company": "제네프제일차(주)",
+  "date": "2026.12.23",
+  "eval_type": "수시",
+  "first_seen": "2026-12-24",
+  "instrument": "SF",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A3- (sf)",
+  "prev_outlook": "",
+  "prev_rating": "A3 (sf)",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|콜마홀딩스(주)|2026.12.23|A-|A-|Stable|Positive": {
+  "company": "콜마홀딩스(주)",
+  "date": "2026.12.23",
+  "eval_type": "수시",
+  "first_seen": "2026-12-24",
+  "kind": "전망변경",
+  "new_outlook": "Positive",
+  "new_rating": "A-",
+  "prev_outlook": "Stable",
+  "prev_rating": "A-",
   "source": "NICE신용평가"
  },
  "NICE신용평가|플라잉메가캐리어제삼차(주)|2026.12.18|A3 (sf)↑|A2+ (sf)|||instrument:SF": {
@@ -953,6 +1014,18 @@
   "new_rating": "A2+ (sf)",
   "prev_outlook": "",
   "prev_rating": "A3 (sf)↑",
+  "source": "NICE신용평가"
+ },
+ "NICE신용평가|한국콜마(주)|2026.12.23|A|A|Stable|Positive": {
+  "company": "한국콜마(주)",
+  "date": "2026.12.23",
+  "eval_type": "수시",
+  "first_seen": "2026-12-24",
+  "kind": "전망변경",
+  "new_outlook": "Positive",
+  "new_rating": "A",
+  "prev_outlook": "Stable",
+  "prev_rating": "A",
   "source": "NICE신용평가"
  },
  "NICE신용평가|한화엔진(주)|2026.12.18|BBB+|BBB+|Stable|Positive": {
@@ -1251,6 +1324,23 @@
   "prev_rating": "CCC",
   "source": "한국기업평가"
  },
+ "한국기업평가|(주)코리아세븐|2026.12.23|A2|A2-||": {
+  "company": "(주)코리아세븐",
+  "date": "2026.12.23",
+  "eval_type": "정기",
+  "first_seen": "2026-12-24",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2-",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=zgyixFgGfYZ5PfPS7yhc6vTT9duIve4.wv@Htpbt9G0=&encSvcSeqNo=CTEMAzwiKmqnMidJXTrupw==&evalNo=2&rptNo=03&fileName=&compCd=615300&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A2",
+  "source": "한국기업평가"
+ },
  "한국기업평가|(주)풍산|2026.10.07|A+|AA-|긍정적|안정적": {
   "company": "(주)풍산",
   "date": "2026.10.07",
@@ -1500,7 +1590,7 @@
   "new_watch": "",
   "pdf": {
    "method": "get",
-   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=OxZgXINxVb6MV@wMMwtTNN7WeW8e0ZH.IE8poJwjjhs=&encSvcSeqNo=UPp9aK5ZuePX@vAN8ixmkQ==&evalNo=2&rptNo=03&fileName=&compCd=235567&compNm="
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=OxZgXINxVb6MV@wMMwtTNN7WeW8e0ZH.IE8poJwjjhs=&encSvcSeqNo=rkezYQRutn4K2.fbq0zKtg==&evalNo=2&rptNo=03&fileName=&compCd=235567&compNm="
   },
   "prev_outlook": "",
   "prev_rating": "A1",
@@ -1682,6 +1772,23 @@
   },
   "prev_outlook": "부정적",
   "prev_rating": "AA-",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|롯데하이마트(주)|2026.12.23|A+|A+|안정적|부정적": {
+  "company": "롯데하이마트(주)",
+  "date": "2026.12.23",
+  "eval_type": "수시",
+  "first_seen": "2026-12-24",
+  "kind": "전망변경",
+  "new_outlook": "부정적",
+  "new_rating": "A+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=74rAAo0WJszotNebJLohU@Wb3Jynablva8qhkwYowvk=&encSvcSeqNo=QfP98Bst00S8gdtQupXWtA==&evalNo=4&rptNo=03&fileName=&compCd=605736&compNm="
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "A+",
   "source": "한국기업평가"
  },
  "한국기업평가|베스트에이제이차(주)|2026.11.20|BBB-|BB+||": {
@@ -2518,6 +2625,30 @@
   "prev_rating": "A1 (sf)",
   "source": "한국신용평가"
  },
+ "한국신용평가|에스디비제사차|2026.12.23|A2- (sf)|A3+ (sf)||": {
+  "company": "에스디비제사차",
+  "date": "2026.12.23",
+  "eval_type": "수시",
+  "first_seen": "2026-12-24",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A3+ (sf)",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261223-49.pdf",
+    "fileTitle": "에스디비제사차",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261223"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A2- (sf)",
+  "source": "한국신용평가"
+ },
  "한국신용평가|에스디비제십차|2026.12.02|A1 (sf)|A2+ (sf)||": {
   "company": "에스디비제십차",
   "date": "2026.12.02",
@@ -2900,6 +3031,30 @@
   },
   "prev_outlook": "",
   "prev_rating": "BBB+ (sf)",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|한독|2026.12.22|BBB|BBB|안정적|부정적": {
+  "company": "한독",
+  "date": "2026.12.22",
+  "eval_type": "수시",
+  "first_seen": "2026-12-24",
+  "kind": "전망변경",
+  "new_outlook": "부정적",
+  "new_rating": "BBB",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261223-25.pdf",
+    "fileTitle": "한독",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261222"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "BBB",
   "source": "한국신용평가"
  }
 }
