@@ -1191,6 +1191,23 @@
   "prev_rating": "BBB",
   "source": "한국기업평가"
  },
+ "한국기업평가|(주)동방|2026.12.24|BBB|BBB|안정적|부정적": {
+  "company": "(주)동방",
+  "date": "2026.12.24",
+  "eval_type": "수시",
+  "first_seen": "2026-12-25",
+  "kind": "전망변경",
+  "new_outlook": "부정적",
+  "new_rating": "BBB",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=7N4AdJg3uy4kcyY6SeSDBVdzklZ7v9DtDwXNnIHkX5A=&encSvcSeqNo=5O5LG3Bu@FfZA0gNHyIo1w==&evalNo=5&rptNo=03&fileName=&compCd=700082&compNm="
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "BBB",
+  "source": "한국기업평가"
+ },
  "한국기업평가|(주)애큐온캐피탈|2026.10.01|A2|A2||": {
   "company": "(주)애큐온캐피탈",
   "date": "2026.10.01",
@@ -1840,6 +1857,23 @@
   },
   "prev_outlook": "",
   "prev_rating": "A3+",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|비케이프로제십구차(주)|2026.12.24|A2|A2-||": {
+  "company": "비케이프로제십구차(주)",
+  "date": "2026.12.24",
+  "eval_type": "수시",
+  "first_seen": "2026-12-25",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2-",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=fsTGtppptRmTp53hBgP8v.ah9hHmM1tPUd6k3BF7zSw=&encSvcSeqNo=0dIeIcPUI2bhYv9o3.6pRw==&evalNo=2&rptNo=03&fileName=&compCd=221628&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A2",
   "source": "한국기업평가"
  },
  "한국기업평가|삼성중공업(주)|2026.11.30|A-|A|긍정적|안정적": {
