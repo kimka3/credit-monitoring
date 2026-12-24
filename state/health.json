@@ -34,11 +34,11 @@
    "raw": 128
   },
   "한국기업평가": {
-   "changes": 43,
+   "changes": 45,
    "excluded_cancel": 67,
-   "latest_date": "2026.12.23",
-   "parsed": 919,
-   "raw": 986
+   "latest_date": "2026.12.24",
+   "parsed": 942,
+   "raw": 1009
   },
   "한국기업평가 Watch": {
    "changes": 0,
@@ -50,8 +50,8 @@
    "changes": 21,
    "excluded_cancel": 0,
    "latest_date": "2026.12.23",
-   "parsed": 828,
-   "raw": 828
+   "parsed": 834,
+   "raw": 834
   }
  },
  "nice_origin": "supplied",
@@ -85,11 +85,11 @@
    "raw": 128
   },
   "한국기업평가": {
-   "changes": 43,
+   "changes": 45,
    "excluded_cancel": 67,
-   "latest_date": "2026.12.23",
-   "parsed": 919,
-   "raw": 986
+   "latest_date": "2026.12.24",
+   "parsed": 942,
+   "raw": 1009
   },
   "한국기업평가 Watch": {
    "changes": 5,
@@ -101,8 +101,8 @@
    "changes": 21,
    "excluded_cancel": 0,
    "latest_date": "2026.12.23",
-   "parsed": 828,
-   "raw": 828
+   "parsed": 834,
+   "raw": 834
   }
  }
 }

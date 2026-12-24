@@ -2027,6 +2027,40 @@
   "prev_rating": "A1",
   "source": "한국기업평가"
  },
+ "한국기업평가|에이치앤엘어드밴스드(주)|2026.12.24|A2|A2-||": {
+  "company": "에이치앤엘어드밴스드(주)",
+  "date": "2026.12.24",
+  "eval_type": "정기",
+  "first_seen": "2026-12-24",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A2-",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=iHKnCNtGzX.0A7cp4PD@rBG2SKf5sfAyUSVHziPwuqU=&encSvcSeqNo=6o102OZNSVhvjlisN4MQFg==&evalNo=2&rptNo=03&fileName=&compCd=312946&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A2",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|에이치앤엘어드밴스드(주)|2026.12.24|A|A-|부정적|안정적": {
+  "company": "에이치앤엘어드밴스드(주)",
+  "date": "2026.12.24",
+  "eval_type": "수시",
+  "first_seen": "2026-12-24",
+  "kind": "등급하향",
+  "new_outlook": "안정적",
+  "new_rating": "A-",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=iHKnCNtGzX.0A7cp4PD@rBG2SKf5sfAyUSVHziPwuqU=&encSvcSeqNo=sAcqgNtNInEZjoDRqhw4Ow==&evalNo=7&rptNo=03&fileName=&compCd=312946&compNm="
+  },
+  "prev_outlook": "부정적",
+  "prev_rating": "A",
+  "source": "한국기업평가"
+ },
  "한국기업평가|에이치와이중앙제일차(주)|2026.08.31|C|D||": {
   "company": "에이치와이중앙제일차(주)",
   "date": "2026.08.31",
