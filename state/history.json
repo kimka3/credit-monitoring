@@ -931,6 +931,18 @@
   "prev_rating": "A3 (sf)",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|케이프투자증권(주)|2026.12.24|A-|A-|Stable|Negative": {
+  "company": "케이프투자증권(주)",
+  "date": "2026.12.24",
+  "eval_type": "수시",
+  "first_seen": "2026-12-28",
+  "kind": "전망변경",
+  "new_outlook": "Negative",
+  "new_rating": "A-",
+  "prev_outlook": "Stable",
+  "prev_rating": "A-",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|콜마홀딩스(주)|2026.12.23|A-|A-|Stable|Positive": {
   "company": "콜마홀딩스(주)",
   "date": "2026.12.23",
@@ -1607,7 +1619,7 @@
   "new_watch": "",
   "pdf": {
    "method": "get",
-   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=OxZgXINxVb6MV@wMMwtTNN7WeW8e0ZH.IE8poJwjjhs=&encSvcSeqNo=rkezYQRutn4K2.fbq0zKtg==&evalNo=2&rptNo=03&fileName=&compCd=235567&compNm="
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=OxZgXINxVb6MV@wMMwtTNN7WeW8e0ZH.IE8poJwjjhs=&encSvcSeqNo=UPp9aK5ZuePX@vAN8ixmkQ==&evalNo=2&rptNo=03&fileName=&compCd=235567&compNm="
   },
   "prev_outlook": "",
   "prev_rating": "A1",
