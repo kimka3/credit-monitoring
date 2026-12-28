@@ -548,6 +548,18 @@
   "prev_rating": "A1 (sf)",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|동화기업(주)|2026.12.28|BBB+|BBB+|Stable|Negative": {
+  "company": "동화기업(주)",
+  "date": "2026.12.28",
+  "eval_type": "수시",
+  "first_seen": "2026-12-29",
+  "kind": "전망변경",
+  "new_outlook": "Negative",
+  "new_rating": "BBB+",
+  "prev_outlook": "Stable",
+  "prev_rating": "BBB+",
+  "source": "NICE신용평가"
+ },
  "NICE신용평가|디비엠비피제칠차(주)|2026.11.26|A2- (sf)|A2 (sf)|||instrument:SF": {
   "company": "디비엠비피제칠차(주)",
   "date": "2026.11.26",
