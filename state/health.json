@@ -1,6 +1,7 @@
 {
  "active_issues": {
-  "88c7b96aa3feb6d90137": "한국기업평가 Watch: 수집량 급감/누락 의심 (직전 5행 → 현재 0행)"
+  "72abeaf69ecb207e9a90": "한국기업평가 Watch: 수집 검증 결과 미완료",
+  "c13c4149af2ecbc6e326": "fetch_kr_watch: JSONDecodeError: Expecting value: line 2 column 1 (char 1)"
  },
  "last_checked": "2026-12-28",
  "last_collected": "2026-12-18",
@@ -39,12 +40,6 @@
    "latest_date": "2026.12.28",
    "parsed": 822,
    "raw": 877
-  },
-  "한국기업평가 Watch": {
-   "changes": 0,
-   "latest_date": "",
-   "parsed": 0,
-   "raw": 12
   },
   "한국신용평가": {
    "changes": 21,
