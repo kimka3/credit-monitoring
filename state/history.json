@@ -1631,7 +1631,7 @@
   "new_watch": "",
   "pdf": {
    "method": "get",
-   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=OxZgXINxVb6MV@wMMwtTNN7WeW8e0ZH.IE8poJwjjhs=&encSvcSeqNo=UPp9aK5ZuePX@vAN8ixmkQ==&evalNo=2&rptNo=03&fileName=&compCd=235567&compNm="
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=OxZgXINxVb6MV@wMMwtTNN7WeW8e0ZH.IE8poJwjjhs=&encSvcSeqNo=rkezYQRutn4K2.fbq0zKtg==&evalNo=2&rptNo=03&fileName=&compCd=235567&compNm="
   },
   "prev_outlook": "",
   "prev_rating": "A1",
@@ -1830,6 +1830,23 @@
   },
   "prev_outlook": "안정적",
   "prev_rating": "A+",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|무림페이퍼(주)|2026.12.28|A-|BBB+|부정적|부정적": {
+  "company": "무림페이퍼(주)",
+  "date": "2026.12.28",
+  "eval_type": "수시",
+  "first_seen": "2026-12-30",
+  "kind": "등급하향",
+  "new_outlook": "부정적",
+  "new_rating": "BBB+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=2C6TfCxf4Om@RLanBQnCMAgp3bYPSyh27PUfCP5XUiE=&encSvcSeqNo=esJFhfWD9WyElEHhBdxeuA==&evalNo=4&rptNo=03&fileName=&compCd=311177&compNm="
+  },
+  "prev_outlook": "부정적",
+  "prev_rating": "A-",
   "source": "한국기업평가"
  },
  "한국기업평가|베스트에이제이차(주)|2026.11.20|BBB-|BB+||": {
@@ -2501,6 +2518,30 @@
   "prev_rating": "BBB+",
   "source": "한국신용평가"
  },
+ "한국신용평가|두산퓨얼셀|2026.12.29|BBB|BBB-|부정적|안정적": {
+  "company": "두산퓨얼셀",
+  "date": "2026.12.29",
+  "eval_type": "수시",
+  "first_seen": "2026-12-30",
+  "kind": "등급하향",
+  "new_outlook": "안정적",
+  "new_rating": "BBB-",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261229-44.pdf",
+    "fileTitle": "두산퓨얼셀",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261229"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "부정적",
+  "prev_rating": "BBB",
+  "source": "한국신용평가"
+ },
  "한국신용평가|롯데손해보험|2026.10.13|BBB+|BBB+↑|부정적|": {
   "company": "롯데손해보험",
   "date": "2026.10.13",
@@ -2595,6 +2636,30 @@
   },
   "prev_outlook": "부정적",
   "prev_rating": "AA-",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|무림캐피탈|2026.12.28|A3|A3-||": {
+  "company": "무림캐피탈",
+  "date": "2026.12.28",
+  "eval_type": "정기",
+  "first_seen": "2026-12-30",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A3-",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261229-12.pdf",
+    "fileTitle": "무림캐피탈",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261228"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "",
+  "prev_rating": "A3",
   "source": "한국신용평가"
  },
  "한국신용평가|무림페이퍼|2026.12.22|A-|BBB+|부정적|안정적": {
