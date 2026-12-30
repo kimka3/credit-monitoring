@@ -4,7 +4,9 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
+
+import requests
 
 import credit_monitor_daily as m
 from monitor_checks import IntegrityError, write_json
@@ -84,3 +86,27 @@ class NiceRecoveryTests(unittest.TestCase):
                     recover(snapshot(datetime.now(timezone.utc)))
                 self.assertFalse((root/'sent.json').exists())
                 self.assertFalse((root/'history.json').exists())
+
+
+class NicePdfLookupTests(unittest.TestCase):
+    """의견서는 부가 기능이다. NICE가 응답하지 않아도 브리핑을 늦추면 안 된다."""
+
+    def lookup(self, *effects):
+        session = Mock()
+        session.get.side_effect = list(effects)
+        rows = [{'company': f'회사{i}', 'cmp_cd': str(i), 'date': '2026.12.29'} for i in range(len(effects))]
+        m.attach_nice_pdfs(session, rows)
+        return session.get.call_count, rows
+
+    def test_no_response_stops_the_remaining_lookups(self):
+        # 2026-12-30 09:26 실행: 36건을 각각 30초씩 기다려 15분 22초(제한 20분).
+        for error in (requests.ConnectTimeout('blocked'), requests.ReadTimeout('slow'),
+                      requests.ConnectionError('reset')):
+            calls, rows = self.lookup(error, error, error)
+            self.assertEqual(calls, 1)
+            self.assertEqual([r['pdfs'] for r in rows], [[], [], []])
+
+    def test_fast_http_error_only_skips_that_company(self):
+        bad = Mock()
+        bad.raise_for_status.side_effect = requests.HTTPError('400')
+        self.assertEqual(self.lookup(bad, bad, bad)[0], 3)

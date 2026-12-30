@@ -662,6 +662,7 @@ def attach_nice_pdfs(session, changes) -> None:
     """
     for e in changes:
         e.setdefault("pdfs", [])
+    for e in changes:
         cmp_cd = e.get("cmp_cd")
         if not cmp_cd:
             continue
@@ -670,6 +671,11 @@ def attach_nice_pdfs(session, changes) -> None:
                             headers={"Referer": NICE_LIST_URL}, timeout=TIMEOUT)
             r.raise_for_status()
             r.encoding = "utf-8"
+        except (requests.ConnectionError, requests.Timeout) as exc:
+            # 무응답이면 나머지도 건마다 30초씩 기다리게 된다. 브리핑은 이 단계 뒤에
+            # 나가므로 남은 조회를 멈춘다(2026-12-30 36건에 15분, 실행 제한 20분).
+            print(f"    NICE 무응답으로 남은 의견서 조회 중단 ({e['company']}): {type(exc).__name__}")
+            break
         except Exception as exc:
             print(f"    상세 조회 실패 {e['company']}: {type(exc).__name__}: {exc}")
             continue
