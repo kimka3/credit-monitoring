@@ -1314,6 +1314,10 @@ def skip_backup_run() -> bool:
     """당일 수집 완료 후 예약·예비 호출의 중복 발송을 막는다."""
     if os.environ.get("GITHUB_ACTIONS") != "true" or os.environ.get("FORCE_RUN") == "true":
         return False
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and (NOW.hour < 8 or NOW.isoweekday() > 5):
+        # 예약은 평일 08:05/08:37뿐이다. 이 시각의 예약 실행은 전날 것이 밀린 것이라
+        # 날짜가 바뀐 채 돌면 새벽에 실패 알림만 나간다(2026-12-16 02:00).
+        return True
     health = latest_health()
     if os.environ.get("NICE_DISCLOSURES"):
         # 직접 수집이 완료된 경우에만 뒤늦게 도착한 예비 원본을 생략한다.
@@ -1468,7 +1472,7 @@ def cli() -> int:
     """명령줄 실행 진입점. 예비 실행 건너뛰기는 여기서만 판단한다. main()에 두면
     Actions 안에서 도는 회귀 테스트까지 건너뛰어 실패한다(2026-11-26)."""
     if skip_backup_run():
-        print(f"✅ 오늘({TODAY}) 이미 정상 완료된 실행이 있어 예비 실행을 건너뜁니다.")
+        print(f"✅ 오늘({TODAY}) 이미 정상 완료됐거나 전날 예약이 밀려 온 실행이라 건너뜁니다.")
         return 0
     return main()
 

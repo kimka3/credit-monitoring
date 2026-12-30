@@ -93,7 +93,8 @@ class ActionsSkipTests(unittest.TestCase):
         health.assert_not_called()
 
     def base_env(self, **extra):
-        env = {'GITHUB_ACTIONS': 'true', 'NICE_DISCLOSURES': '', 'FORCE_RUN': 'false'}
+        env = {'GITHUB_ACTIONS': 'true', 'GITHUB_EVENT_NAME': 'workflow_dispatch',
+               'NICE_DISCLOSURES': '', 'FORCE_RUN': 'false'}
         env.update(extra)
         return env
 
@@ -101,6 +102,17 @@ class ActionsSkipTests(unittest.TestCase):
         result, scrape = self.run_monitor(self.base_env(), {'last_success': m.TODAY, 'active_issues': {}})
         self.assertEqual(result, 0)
         scrape.assert_not_called()
+
+    def test_schedule_delayed_past_midnight_does_not_run_as_the_next_day(self):
+        # 12/15 예약이 12/16 02:00에 돌아 NICE 실패 알림을 새벽에 보냈다.
+        yesterday = {'last_success': '2026-12-15', 'last_collected': '2026-12-15', 'active_issues': {}}
+        def run(event, *when):
+            with patch.object(m, 'NOW', datetime(2026, 12, *when, tzinfo=nice_feed.KST)):
+                return self.run_monitor(self.base_env(GITHUB_EVENT_NAME=event), yesterday)[0]
+        self.assertEqual(run('schedule', 16, 2, 0), 0)
+        self.assertEqual(run('schedule', 19, 9, 0), 0)      # 금요일 예약이 토요일로 밀림
+        self.assertEqual(run('schedule', 16, 12, 9), 'ran')
+        self.assertEqual(run('workflow_dispatch', 16, 7, 24), 'ran')
 
     def test_backup_trigger_runs_if_today_not_completed(self):
         result, _ = self.run_monitor(self.base_env(), {'last_success': '2026-01-01', 'active_issues': {}})

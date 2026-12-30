@@ -118,6 +118,18 @@ class SourceIntegrityTests(unittest.TestCase):
         self.assertTrue(check(2))
         self.assertTrue(check(20))
 
+    def test_watch_entries_released_after_default_are_not_a_collection_loss(self):
+        # 2026-12-18 대동 등 5행이 부도로 검토 해제돼 목록에서 빠졌다. 원본은 22 -> 12행.
+        label = '한국기업평가 Watch'
+        health = {'sources': {label: {'raw': 22, 'parsed': 5, 'latest_date': '2026.12.11'}}}
+        def check(raw):
+            return checks.volume_issues(health, {label: {'raw': raw, 'parsed': 0}}, '2026.11.21')
+        self.assertEqual(check(12), [])
+        self.assertEqual(check(17), [])
+        self.assertTrue(check(18))   # 5행이 사라졌는데 원본은 4행만 줄었다
+        self.assertTrue(check(0))
+        self.assertTrue(check(4))
+
 
 class RuntimeIntegrityTests(unittest.TestCase):
     def setUp(self):

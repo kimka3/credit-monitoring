@@ -33,13 +33,14 @@ def volume_issues(health, stats, cutoff):
         previous = health.get('sources', {}).get(label, {})
         old, new = previous.get('parsed', 0), current.get('parsed', 0)
         # Watch 원본은 전체 활성 목록이며 parsed는 최근 30일 등록분만 센다.
-        # 최근 등록 1건이 사라져도 나머지 원본이 유지되면 목록 전체가 빈 것이 아니다.
+        # 등급 확정·부도로 검토가 풀리면 최근 등록분도 목록에서 빠진다. 줄어든 최근
+        # 등록분만큼 원본도 줄었으면 정상 해제다(2026-12-18 대동 등 5행, 원본 22 -> 12).
         if label.endswith(' Watch') and 'raw' in previous and 'raw' in current:
             before, after = previous['raw'], current['raw']
             if before > 0 and (after == 0 or after < before * .2):
                 issues.append(f'{label}: 수집량 급감/누락 의심 (직전 {before}행 → 현재 {after}행)')
                 continue
-            if old == 1 and new == 0 and after > 0 and after == before - 1:
+            if 0 < old - new <= before - after:
                 continue
         if ((old >= 20 and new < old * .2) or (old > 0 and new == 0)) and previous.get('latest_date', '') >= cutoff:
             issues.append(f'{label}: 수집량 급감/누락 의심 (직전 {old}행 → 현재 {new}행)')
