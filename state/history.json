@@ -775,6 +775,23 @@
   "prev_rating": "A1 (sf)",
   "source": "NICE신용평가"
  },
+ "NICE신용평가|에스케이실트론(주)|2026.12.30||A2+|||watch|CP": {
+  "company": "에스케이실트론(주)",
+  "date": "2026.12.30",
+  "eval_type": "Watch 등록",
+  "event_type": "watch_registration",
+  "first_seen": "2026-12-31",
+  "instrument": "CP",
+  "kind": "검토변경",
+  "new_outlook": "",
+  "new_rating": "A2+",
+  "new_watch": "하향검토",
+  "prev_outlook": "",
+  "prev_rating": "",
+  "source": "NICE신용평가",
+  "source_url": "https://www.nicerating.com/disclosure/totalWatchList.do",
+  "watch_reason": "대주주/경영권 변경"
+ },
  "NICE신용평가|에스케이인천석유화학(주)|2026.12.18||A+|||watch|SB": {
   "company": "에스케이인천석유화학(주)",
   "date": "2026.12.18",
@@ -1631,7 +1648,7 @@
   "new_watch": "",
   "pdf": {
    "method": "get",
-   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=OxZgXINxVb6MV@wMMwtTNN7WeW8e0ZH.IE8poJwjjhs=&encSvcSeqNo=rkezYQRutn4K2.fbq0zKtg==&evalNo=2&rptNo=03&fileName=&compCd=235567&compNm="
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=OxZgXINxVb6MV@wMMwtTNN7WeW8e0ZH.IE8poJwjjhs=&encSvcSeqNo=UPp9aK5ZuePX@vAN8ixmkQ==&evalNo=2&rptNo=03&fileName=&compCd=235567&compNm="
   },
   "prev_outlook": "",
   "prev_rating": "A1",
@@ -1998,6 +2015,23 @@
   },
   "prev_outlook": "",
   "prev_rating": "C",
+  "source": "한국기업평가"
+ },
+ "한국기업평가|에스디비제사차(주)|2026.12.30|A2-|A3+||": {
+  "company": "에스디비제사차(주)",
+  "date": "2026.12.30",
+  "eval_type": "수시",
+  "first_seen": "2026-12-31",
+  "kind": "등급하향",
+  "new_outlook": "",
+  "new_rating": "A3+",
+  "new_watch": "",
+  "pdf": {
+   "method": "get",
+   "url": "https://www.korearatings.com/ajaxa/fileCpnt/reportFileDown.do?dumm=asdf&encFileNm=1r5bsOOEgzKX3LIkCdL8QP8MiUqpVZVra8rQXu1NNTc=&encSvcSeqNo=IvIT4qQjua0x5VUZpiCFNA==&evalNo=2&rptNo=03&fileName=&compCd=227850&compNm="
+  },
+  "prev_outlook": "",
+  "prev_rating": "A2-",
   "source": "한국기업평가"
  },
  "한국기업평가|에스케이하이닉스(주)|2026.12.07|AA+|AA+|안정적|긍정적": {
@@ -2974,6 +3008,54 @@
   "prev_rating": "A",
   "source": "한국신용평가"
  },
+ "한국신용평가|에이치디한국조선해양|2026.12.29|AA-|AA-|안정적|긍정적": {
+  "company": "에이치디한국조선해양",
+  "date": "2026.12.29",
+  "eval_type": "수시",
+  "first_seen": "2026-12-31",
+  "kind": "전망변경",
+  "new_outlook": "긍정적",
+  "new_rating": "AA-",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261230-5.pdf",
+    "fileTitle": "에이치디한국조선해양",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261229"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "AA-",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|에이치디현대|2026.12.29|AA-|AA-|안정적|긍정적": {
+  "company": "에이치디현대",
+  "date": "2026.12.29",
+  "eval_type": "수시",
+  "first_seen": "2026-12-31",
+  "kind": "전망변경",
+  "new_outlook": "긍정적",
+  "new_rating": "AA-",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261230-7.pdf",
+    "fileTitle": "에이치디현대",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261229"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "AA-",
+  "source": "한국신용평가"
+ },
  "한국신용평가|에이치디현대오일뱅크|2026.12.08|AA-|AA-|안정적|긍정적": {
   "company": "에이치디현대오일뱅크",
   "date": "2026.12.08",
@@ -2990,6 +3072,54 @@
     "gubun": "2",
     "menuCd": "R8",
     "writedate": "20261208"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "AA-",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|에이치디현대일렉트릭|2026.12.29|AA-|AA-|안정적|긍정적": {
+  "company": "에이치디현대일렉트릭",
+  "date": "2026.12.29",
+  "eval_type": "수시",
+  "first_seen": "2026-12-31",
+  "kind": "전망변경",
+  "new_outlook": "긍정적",
+  "new_rating": "AA-",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261230-9.pdf",
+    "fileTitle": "에이치디현대일렉트릭",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261229"
+   },
+   "method": "post",
+   "url": "https://www.kisrating.com/fileDown.do"
+  },
+  "prev_outlook": "안정적",
+  "prev_rating": "AA-",
+  "source": "한국신용평가"
+ },
+ "한국신용평가|에이치디현대중공업|2026.12.29|AA-|AA-|안정적|긍정적": {
+  "company": "에이치디현대중공업",
+  "date": "2026.12.29",
+  "eval_type": "수시",
+  "first_seen": "2026-12-31",
+  "kind": "전망변경",
+  "new_outlook": "긍정적",
+  "new_rating": "AA-",
+  "pdf": {
+   "fields": {
+    "fileName": "rs20261230-3.pdf",
+    "fileTitle": "에이치디현대중공업",
+    "freeYn": "",
+    "gubun": "2",
+    "menuCd": "R8",
+    "writedate": "20261229"
    },
    "method": "post",
    "url": "https://www.kisrating.com/fileDown.do"

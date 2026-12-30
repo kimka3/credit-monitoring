@@ -1,7 +1,9 @@
 {
- "active_issues": {},
- "last_checked": "2026-12-30",
- "last_collected": "2026-12-30",
+ "active_issues": {
+  "e013e3dfb9aaa1711f86": "보충조회에서 미발송 공시 발견 4건 (지연 공시/누락 가능): 에이치디현대 [2026.12.29], 에이치디현대일렉트릭 [2026.12.29], 에이치디현대중공업 [2026.12.29], 에이치디한국조선해양 [2026.12.29]"
+ },
+ "last_checked": "2026-12-31",
+ "last_collected": "2026-12-31",
  "last_success": "2026-12-30",
  "latest_sources": {
   "NICE SF": {
@@ -12,9 +14,9 @@
    "raw": 12
   },
   "NICE Watch": {
-   "changes": 8,
-   "latest_date": "2026.12.18",
-   "parsed": 8,
+   "changes": 9,
+   "latest_date": "2026.12.30",
+   "parsed": 9,
    "raw": 15
   },
   "NICE 유동화익스포져": {
@@ -33,10 +35,10 @@
   },
   "한국기업평가": {
    "changes": 46,
-   "excluded_cancel": 55,
-   "latest_date": "2026.12.29",
-   "parsed": 853,
-   "raw": 908
+   "excluded_cancel": 53,
+   "latest_date": "2026.12.30",
+   "parsed": 816,
+   "raw": 869
   },
   "한국기업평가 Watch": {
    "changes": 0,
@@ -45,15 +47,15 @@
    "raw": 12
   },
   "한국신용평가": {
-   "changes": 23,
+   "changes": 25,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.29",
-   "parsed": 783,
-   "raw": 783
+   "latest_date": "2026.12.30",
+   "parsed": 735,
+   "raw": 735
   }
  },
  "nice_origin": "supplied",
- "nice_verified": "2026-12-30",
+ "nice_verified": "2026-12-31",
  "sources": {
   "NICE SF": {
    "changes": 12,
@@ -63,9 +65,9 @@
    "raw": 12
   },
   "NICE Watch": {
-   "changes": 8,
-   "latest_date": "2026.12.18",
-   "parsed": 8,
+   "changes": 9,
+   "latest_date": "2026.12.30",
+   "parsed": 9,
    "raw": 15
   },
   "NICE 유동화익스포져": {
@@ -84,10 +86,10 @@
   },
   "한국기업평가": {
    "changes": 46,
-   "excluded_cancel": 55,
-   "latest_date": "2026.12.29",
-   "parsed": 853,
-   "raw": 908
+   "excluded_cancel": 53,
+   "latest_date": "2026.12.30",
+   "parsed": 816,
+   "raw": 869
   },
   "한국기업평가 Watch": {
    "changes": 0,
@@ -96,11 +98,11 @@
    "raw": 12
   },
   "한국신용평가": {
-   "changes": 23,
+   "changes": 25,
    "excluded_cancel": 0,
-   "latest_date": "2026.12.29",
-   "parsed": 783,
-   "raw": 783
+   "latest_date": "2026.12.30",
+   "parsed": 735,
+   "raw": 735
   }
  }
 }
